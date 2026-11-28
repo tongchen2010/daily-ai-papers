@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-11-27** · browse the full archive below.
+**Latest digest: 2026-11-28** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-11-27
+# arXiv AI/ML digest — 2026-11-28
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [GeoCAM: Self-Supervised Sonar-Optical Representation Learning via Geographic Overlap Supervision](https://arxiv.org/abs/2611.34218)
-**Fadi Abdeladhim Zidi, Andrea De Salve, Giuseppe Celeste, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34218) · [pdf](https://arxiv.org/pdf/2611.34218)  ·  relevance 24
-<br>matched: `representation learning`, `self-supervised`
+### 1. [Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities](https://arxiv.org/abs/2611.34721v1)
+**Vo Minh Khoi Nguyen, Dat Tien Chung, Quang Minh Khoa Le, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2611.34721v1) · [pdf](https://arxiv.org/pdf/2611.34721v1)  ·  relevance 23
+<br>matched: `alzheimer`, `neuroimaging`
 
-> Cross-modal self-supervised learning for paired side-scan sonar and underwater optical imagery is a promising direction for benthic habitat understanding, but it remains underexplored because existing methods do not fully exploit the one-to-many correspondences and geographic metadata available in real opti-acoustic surveys. This limits the ability to learn representations that are both semantically meaningful and geometrically consistent from abundant unlabeled marine data.…
+> Alzheimer's disease is diagnosed from clinical, biospecimen and imaging evidence, but few patients undergo every test. Because these modalities are complementary, a missing one has many plausible values. Most existing methods leave it out or train on one estimate, so their classifier never sees its other values, and the estimate is never checked against the diagnosis. We address both gaps with on-policy distillation: the model fills in the missing modalities itself, and…
 
-### 2. [EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning](https://arxiv.org/abs/2611.33706)
-**Ting Lei, Yu Chen, Yang Liu**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.33706) · [pdf](https://arxiv.org/pdf/2611.33706)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `agent`, `multimodal`
+### 2. [SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750v1)
+**Xiang Li, Hongyu Zhou, Ya-Li Li, et al.**  ·  `cs.RO`  ·  [abs](https://arxiv.org/abs/2611.34750v1) · [pdf](https://arxiv.org/pdf/2611.34750v1)  ·  relevance 18
+<br>matched: `llm`, `agent`, `multimodal`
 
-> Hallucinations in multimodal large language models (MLLMs) often arise from visual assumptions that go unchecked. Self-reflection, multi-agent debate, and counterfactual verification can reinforce erroneous conclusions when they rely on the same unverified visual assumptions. External visual tools can provide verifiable evidence, but models may select the wrong tools, supply incorrect parameters, or ignore or contradict the evidence they obtain. In this work, we propose EVA,…
+> LLM agents have made remarkable progress in robot manipulation, yet they suffer from expensive inference, dense step-by-step control, and tool bottlenecks. We introduce SOLVE, a training-free, versatile and efficient agent policy: a multimodal LLM agent writes a sparse, ordered sequence of 6-DoF end-effector keyposes per call, observes the result, and writes the next, while a motion planner interpolates between them. The agent decides the number and spacing of keyposes for…
 
-### 3. [Lost in the Grid: Where Multimodal LLMs Fail Between Seeing and Planning](https://arxiv.org/abs/2611.34152)
-**Luoxi Zhang, Tianyi Tan, Jiawei Liu, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34152) · [pdf](https://arxiv.org/pdf/2611.34152)  ·  relevance 21
+### 3. [ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration](https://arxiv.org/abs/2611.34903v1)
+**Tianru Zhang, Mayank Nautiyal, Hugo Eidmann, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34903v1) · [pdf](https://arxiv.org/pdf/2611.34903v1)  ·  relevance 15
 <br>matched: `large language model`, `llm`, `multimodal`
 
-> Multimodal large language models (MLLMs) excel at static visual understanding and are increasingly applied to spatial planning, where a model interprets a visual layout and outputs an action sequence to reach a goal. Grid games are a common testbed for this ability because their rules are explicit and a solver can verify every move. Yet existing benchmarks mostly report end-to-end success rates, which hide whether a failure stems from visual perception, rule application, or…
+> Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform sampling often misses task-relevant keyframes, while recent training-free selectors instead pick frames by how well each one matches the question under an image-text alignment (ITA) score. However, we show that ITA signals correspond poorly with the MLLM's true needs: their rankings…
 
-### 4. [InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories](https://arxiv.org/abs/2611.33788)
-**Yu Yang, Jiafeng Song, Baraa F Abed, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.33788) · [pdf](https://arxiv.org/pdf/2611.33788)  ·  relevance 18
-<br>matched: `longitudinal`, `diffusion model`, `large language model`, `llm`
+### 4. [A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom](https://arxiv.org/abs/2611.34868v1)
+**Joy Bose, Srinivas Adyapak**  ·  `cs.CR`  ·  [abs](https://arxiv.org/abs/2611.34868v1) · [pdf](https://arxiv.org/pdf/2611.34868v1)  ·  relevance 15
+<br>matched: `longitudinal`, `large language model`, `llm`
 
-> Objective: To develop and validate InterGenEHR$^+$, an interactive framework for natural language-conditioned generation of synthetic tabular electronic health records (EHRs) and longitudinal trajectories for scenario-based evaluation of machine learning models. Methods: An optional large language model (LLM) parser converts clinical requests into structured constraints. Conditional variational autoencoders and diffusion models generate single-time-point records, while…
+> Large Language Models (LLMs) are increasingly integrated into telecommunications for customer service, network analytics, and operational support. While offering efficiency and innovation, their deployment raises critical privacy, security, and ethical challenges due to the uniquely sensitive and longitudinal nature of telecom data. This paper presents a survey of LLM risks and safeguards in telecom context. Our survey introduces a telecom-specific taxonomy linking privacy,…
 
-### 5. [Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments](https://arxiv.org/abs/2611.34254)
-**Yinjun Liu, Xinye Li, Ruisen Peng, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.34254) · [pdf](https://arxiv.org/pdf/2611.34254)  ·  relevance 18
-<br>matched: `large language model`, `llm`, `agent`
+### 5. [VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models](https://arxiv.org/abs/2611.34819v1)
+**Jiaming Luo, Jiacheng Ji, Haoan Jin, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2611.34819v1) · [pdf](https://arxiv.org/pdf/2611.34819v1)  ·  relevance 15
+<br>matched: `large language model`, `llm`, `interpretab`
 
-> Large language models (LLMs) perform well on chemistry knowledge benchmarks, which mainly assess question answering and isolated tasks. Chemical research, however, requires using specialized tools and interpreting their outputs to obtain chemically valid results. To address this gap, we introduce Crucible Bench to evaluate this ability across all four stages of the design-make-test-analyze (DMTA) cycle. The benchmark contains 1,078 tasks in 12 task families curated from 18…
+> Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate support. Existing safety benchmarks often measure isolated violations, leaving unclear what underlying response competence their scores represent. We introduce VulnSafe, a Chinese capability assessment centered on…
 
-### 6. [Psychophysics of Duration Perception in Multimodal Large Language Models](https://arxiv.org/abs/2611.33176)
-**Auss Abbood, Zihao Fu, Nigel Collier**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2611.33176) · [pdf](https://arxiv.org/pdf/2611.33176)  ·  relevance 18
-<br>matched: `large language model`, `multimodal`
+### 6. [Stranger Things: When Objects Appear Without Their Typical Neighbors](https://arxiv.org/abs/2611.34881v1)
+**Siddhartha Gairola, Jiahao Xie, Anna Kukleva, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34881v1) · [pdf](https://arxiv.org/pdf/2611.34881v1)  ·  relevance 12
+<br>matched: `self-supervised`, `transformer`, `large language model`, `multimodal`
 
-> Studies of time perception in language models focus mainly on text-based settings. Yet multimodal models are increasingly used for tasks that require perceiving the passage of time, making the limits of their temporal perception important to understand. We measure the limits of duration perception from audio against a human baseline to address this gap. Drawing from psychophysics, we operationalise duration perception as a melody recognition task, testing when a melody…
+> Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual features, which we call typicality bias. While extensively studied in the pre-Transformer era, it has often been assumed that architectural and scale improvements would naturally solve it, and a…
 
-### 7. [CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2611.33242)
-**Danil Kostromin, Andrey Sakhovskiy, Semen Budennyy**  ·  `cs.MA`  ·  [abs](https://arxiv.org/abs/2611.33242) · [pdf](https://arxiv.org/pdf/2611.33242)  ·  relevance 18
-<br>matched: `large language model`, `llm`, `agent`
+### 7. [Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation](https://arxiv.org/abs/2611.34863v1)
+**Harsha Karipineni, Rajesh Reddy Chintha**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34863v1) · [pdf](https://arxiv.org/pdf/2611.34863v1)  ·  relevance 12
+<br>matched: `transformer`, `segmentation`
 
-> Multi-agent systems (MAS) built on large language models (LLMs) distribute reasoning across specialized agents that must exchange messages and invoke tools reliably. Existing evaluations typically couple communication with open domain tasks, making it difficult to determine whether a failure arises from reasoning, malformed tool use, lost messages, or forgotten requests. Prior benchmarks do not isolate communication execution or measure routing redundancy against a known…
+> Vision transformers are strong but costly image encoders for video object segmentation. Training-free token merging cuts compute uniformly across the frame, including on tracked objects. We give a frozen DINOv3 ViT inside a trained Cutie head a training-free focus map: full resolution where the segmenter expects its objects and coarser merging elsewhere. Protecting only the previous frame's mask works on short clips but fails on long videos, where fast motion pushes targets…
 
-### 8. [LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining](https://arxiv.org/abs/2611.34270)
-**Yuntong Chen, Yingqi Li, Qiwen Shen, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2611.34270) · [pdf](https://arxiv.org/pdf/2611.34270)  ·  relevance 18
-<br>matched: `llm`, `interpretab`
+### 8. [What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context](https://arxiv.org/abs/2611.34751v1)
+**Jun Gao, Shuchao Bi**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.34751v1) · [pdf](https://arxiv.org/pdf/2611.34751v1)  ·  relevance 12
+<br>matched: `large language model`, `llm`
 
-> Interpretable tool wear assessment in CNC machining is challenging. Existing diagnostic models have high accuracy but provide limited guidance for tool replacement. This study proposes a two layer framework combining deep learning wear classification and LLM assisted reasoning. The first layer uses PCA Loading feature selection and optimized GRU to recognize three wear states, achieving 98.38 percent macro F1 score on the PHM2010 dataset. The second layer uses LLMs to…
+> Mathematicians solve problems faster when they know the right theory. We ask how much a stated theory is worth to a large language model (LLM) solver, and whether a model can write that theory itself. In a length-matched protocol, adding the right theory to the context of Qwen3-14B raises pass@1 on pattern waiting-time problems from 0.37 to 0.83 and cuts the median tokens of correct solutions from 10.2k to 6.3k, while worked examples of the same length do not help. The gain…
 
-### 9. [Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment](https://arxiv.org/abs/2611.33175)
-**Michael Hemenway, Edward W. Wolfe**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2611.33175) · [pdf](https://arxiv.org/pdf/2611.33175)  ·  relevance 18
-<br>matched: `transformer`, `interpretab`, `explainab`
+### 9. [A gene informed benchmark for BioScoring of pathology foundation models](https://arxiv.org/abs/2611.34930v1)
+**Paul Vilars, Vincent Quoc-Huy Trinh, Maria Vakalopoulou, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2611.34930v1) · [pdf](https://arxiv.org/pdf/2611.34930v1)  ·  relevance 9
+<br>matched: `foundation model`
 
-> Transformer-based automated writing scoring models can achieve strong agreement with human scores while providing limited transparency into the response characteristics associated with their predictions. This study evaluated a feature-based post-hoc explanation approach in which explanatory fidelity was established before feature importance was interpreted. English Language Arts responses from three writing prompts in Grades 6 and 8 were analyzed, with about 12,700 responses…
+> Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embeddings into sparse…
 
-### 10. [Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?](https://arxiv.org/abs/2611.33836)
-**Yixuan Duan, Kexin Geng, Hanwen Xu, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.33836) · [pdf](https://arxiv.org/pdf/2611.33836)  ·  relevance 17
-<br>matched: `large language model`, `llm`, `agent`, `multimodal`
+### 10. [High-Fidelity Image Matting with Pixel-Space Diffusion Transformers](https://arxiv.org/abs/2611.34929v1)
+**Baihan Yang, Xin Lin, Yufan Wei, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34929v1) · [pdf](https://arxiv.org/pdf/2611.34929v1)  ·  relevance 9
+<br>matched: `diffusion model`, `transformer`
 
-> Multimodal large language models (MLLMs) are becoming general readers of medical images, yet they remain weak at locating small abnormalities. Brain metastases expose this gap: at 384 px a 0.1 mL lesion covers less than a quarter of one visual token, and at one false positive per scan frontier MLLMs find fewer than 30% of lesions of 0.1-1 mL. Fine-tuning on one dataset helps but transfers poorly, and improving it further is slow trial and error steered by a single score. We…
+> Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precision required for matting. We present PixelMatte, a framework that adapts pretrained pixel-space diffusion transformers for high-fidelity image matting. We show…
 
-### 11. [PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models](https://arxiv.org/abs/2611.33966)
-**Michael Ruofan Zeng, Junaid Hasan, Xuanyu Yang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.33966) · [pdf](https://arxiv.org/pdf/2611.33966)  ·  relevance 17
-<br>matched: `large language model`, `llm`, `agent`, `interpretab`
+### 11. [Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation](https://arxiv.org/abs/2611.34907v1)
+**Shaoteng Liu, Shuai Yang, Wei Huang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.34907v1) · [pdf](https://arxiv.org/pdf/2611.34907v1)  ·  relevance 9
+<br>matched: `llm`, `agent`
 
-> There are several approaches to AI-driven mathematical discovery. One of these involves the use of large language models (LLMs) to resolve well-specified conjectures via text-based reasoning, while another uses narrow models and interpretability for more open-ended, human-in-the-loop exploration using object-based mathematical data. The latter is limited in its ability to move beyond simple empirical pattern detection while the former is not well-designed for direct,…
+> Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow. We present Agentic LongLive, an asynchronous agentic memory for long…
 
-### 12. [A Semantics-First Approach to Multimodal Video Captioning with Frozen Encoders and Stabilized Reinforcement Learning](https://arxiv.org/abs/2611.33409)
-**Albert Chiwara, Erhan Guven**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.33409) · [pdf](https://arxiv.org/pdf/2611.33409)  ·  relevance 17
-<br>matched: `transformer`, `large language model`, `llm`, `multimodal`
+### 12. [Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits](https://arxiv.org/abs/2611.34887v1)
+**Cristiano Landi, Alessio Cascione, Riccardo Guidotti**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2611.34887v1) · [pdf](https://arxiv.org/pdf/2611.34887v1)  ·  relevance 9
+<br>matched: `interpretab`
 
-> We propose the Audio-Visual Query Transformer (AVQFormer), a highly efficient architecture built upon a 2.7B parameter LLM featuring a fixed-length $K=16$ semantic alignment module, stabilized via Adaptive Self-Critical Sequence Training (ASCST) with Entropy Regularization. Multimodal Large Language Models (LLMs) often rely on global audio representations to compensate for inefficient, frame-based visual encoders. While our Phase 1 prompted evaluations demonstrate that the…
+> Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aiming to guide instance routing and enhance predictive performance. These strategies range from axis-parallel and oblique splits based on feature values to proximity-based splits using exemplar instances and more complex hybrid approaches. However, no single…
 
 
-<sub>Generated 2026-11-27 21:57 UTC via the arXiv API.</sub>
+<sub>Generated 2026-11-28 20:55 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-11-28](digests/2026-11-28.md) — 12 papers
 - [2026-11-27](digests/2026-11-27.md) — 12 papers
 - [2026-11-26](digests/2026-11-26.md) — 12 papers
 - [2026-11-25](digests/2026-11-25.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-09-30](digests/2026-09-30.md) — 12 papers
 - [2026-09-29](digests/2026-09-29.md) — 12 papers
 - [2026-09-28](digests/2026-09-28.md) — 12 papers
-- [2026-09-26](digests/2026-09-26.md) — 12 papers
 
-_…and 89 earlier digests in [`digests/`](digests/)._
+_…and 90 earlier digests in [`digests/`](digests/)._
 
 ---
 
