@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-11-28** · browse the full archive below.
+**Latest digest: 2026-11-29** · browse the full archive below.
 
 ## How it works
 
@@ -29,7 +29,7 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-11-28
+# arXiv AI/ML digest — 2026-11-29
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
@@ -106,12 +106,13 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 > Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aiming to guide instance routing and enhance predictive performance. These strategies range from axis-parallel and oblique splits based on feature values to proximity-based splits using exemplar instances and more complex hybrid approaches. However, no single…
 
 
-<sub>Generated 2026-11-28 20:55 UTC via the arXiv API.</sub>
+<sub>Generated 2026-11-29 21:17 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-11-29](digests/2026-11-29.md) — 12 papers
 - [2026-11-28](digests/2026-11-28.md) — 12 papers
 - [2026-11-27](digests/2026-11-27.md) — 12 papers
 - [2026-11-26](digests/2026-11-26.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-01](digests/2026-10-01.md) — 12 papers
 - [2026-09-30](digests/2026-09-30.md) — 12 papers
 - [2026-09-29](digests/2026-09-29.md) — 12 papers
-- [2026-09-28](digests/2026-09-28.md) — 12 papers
 
-_…and 90 earlier digests in [`digests/`](digests/)._
+_…and 91 earlier digests in [`digests/`](digests/)._
 
 ---
 
