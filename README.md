@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-01** · browse the full archive below.
+**Latest digest: 2026-12-02** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-01
+# arXiv AI/ML digest — 2026-12-02
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [HINT-AD: Hierarchical and Interpretable Transformer for Speech-Based Alzheimer's Disease Staging and Marker Discovery](https://arxiv.org/abs/2611.36884)
-**Yang Han, Jacqueline CK Lam, Victor OK Li, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2611.36884) · [pdf](https://arxiv.org/pdf/2611.36884)  ·  relevance 41
-<br>matched: `alzheimer`, `neuroimaging`, `longitudinal`, `transformer`, `interpretab`
+### 1. [PatientSpace: A multimodal graph-based latent representation framework for modeling neurodegenerative disease heterogeneity](https://arxiv.org/abs/2612.00036)
+**Dorian Manouvriez (Univ. Lille, CNRS, Inserm, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.00036) · [pdf](https://arxiv.org/pdf/2612.00036)  ·  relevance 51
+<br>matched: `alzheimer`, `dementia`, `neurodegenerative`, `neuroimaging`, `disease progression`, `longitudinal`
 
-> Speech-based studies of cognitive impairment often distinguish patients from cognitively normal controls. We study cross-sectional staging within mild cognitive impairment (MCI): can a picture description distinguish an early MCI (eMCI) label from a late MCI (lMCI) label at the same assessment? HINT-AD uses marker-specific queries to retrieve acoustic evidence and transcript spans. Four successive stages carry phonological, syntactic, semantic, and cognitive-linguistic…
+> Neurodegenerative diseases such as Alzheimer's disease (AD) and frontotemporal dementia (FTD) exhibit substantial biological and clinical heterogeneity, complicating diagnosis, subtype characterization, and prediction of disease progression. We introduce PatientSpace, a multimodal graph-based latent representation framework designed to model neurodegenerative disease heterogeneity using T1-weighted MRI and FDG-PET. PatientSpace is built upon a structured variational…
 
-### 2. [Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics](https://arxiv.org/abs/2611.36759)
-**Konstantinos Barmpas, Na Lee, Yannis Panagakis, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2611.36759) · [pdf](https://arxiv.org/pdf/2611.36759)  ·  relevance 32
-<br>matched: `alzheimer`, `foundation model`, `disease progression`
+### 2. [Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection](https://arxiv.org/abs/2612.02381)
+**Lukas Mulzer, Tom\'as Arias-Vergara, Andreas Maier, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.02381) · [pdf](https://arxiv.org/pdf/2612.02381)  ·  relevance 35
+<br>matched: `alzheimer`, `neuroimaging`, `interpretab`, `explainab`
 
-> Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs),…
+> Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture description speech offers a low-cost, non-invasive window onto early cognitive and linguistic change, but the high-performing models applied to it are typically opaque, limiting clinical interpretability. We investigate whether pragmatic and…
 
-### 3. [Multifidelity Graph Neural Networks for 3D Flow Prediction in Aircraft Design Optimization](https://arxiv.org/abs/2611.36651)
-**Mark Sperry, Dean E. Bryson, John T. Hwang**  ·  `cs.CE`  ·  [abs](https://arxiv.org/abs/2611.36651) · [pdf](https://arxiv.org/pdf/2611.36651)  ·  relevance 31
-<br>matched: `graph neural network`, `graph neural`, `gnn`
+### 3. [Logic Gate Graph Neural Networks with Exact Count-Preserving Rules](https://arxiv.org/abs/2612.02147)
+**Dehn Xu, Tim Katzke, Emmanuel M\"uller**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.02147) · [pdf](https://arxiv.org/pdf/2612.02147)  ·  relevance 34
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `explainab`
 
-> A major bottleneck in high-fidelity, adjoint-based aircraft multidisciplinary design optimization (MDO) is the cost of repeatedly evaluating computational fluid dynamics (CFD) models. Modern scientific machine learning models for aerodynamics are computationally efficient, but often focus on 2D prediction, are single-fidelity, or are not considered for use in gradient-based optimization. We present a multifidelity graph neural network (GNN) method for 3D flow prediction and…
+> Many Graph Neural Network (GNN) explainers select influential subgraphs for local predictions, but do not show which patterns the GNN uses across a class. Logic-based explanations address this with logical rules over combinations of subgraph patterns (motifs). However, these rules act as surrogates to the trained GNN and can disagree with the model. Self-explainable logic GNNs, such as LogiX-GIN, train continuous units and binarize them afterward, so their rules likewise…
 
-### 4. [ADD-Net+: A Leakage-Free and Explainable Deep Learning Framework for Alzheimer's Disease Staging from MRI](https://arxiv.org/abs/2611.35032)
-**Timothy Oluwapelumi Adeyemi**  ·  `eess.IV`  ·  [abs](https://arxiv.org/abs/2611.35032) · [pdf](https://arxiv.org/pdf/2611.35032)  ·  relevance 30
-<br>matched: `alzheimer`, `interpretab`, `explainab`
+### 4. [Quantum Graph Neural Networks for Jet Tagging on Quantum Hardware](https://arxiv.org/abs/2609.04367)
+**Benjamin Jobilal, Jinghong Yang, Trevor Smith, et al.**  ·  `hep-ph`  ·  [abs](https://arxiv.org/abs/2609.04367) · [pdf](https://arxiv.org/pdf/2609.04367)  ·  relevance 34
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `interpretab`
 
-> Alzheimer's disease (AD) staging from MRI is often benchmarked against ADD-Net, whose evaluation protocol applies SMOTETomek resampling before train/validation/test partitioning. This ordering creates a risk of information leakage across splits that may lead to optimistic estimates of model generalisation. We introduce ADD-Net+, a leakage-free, attention-enhanced, explainable convolutional framework that enforces stratified partitioning before any resampling, embeds…
+> Jets are central to the physics programs of both current and future colliders, from precision Standard Model measurements and searches for new physics at the Large Hadron Collider to studies of nucleon structure at the future Electron-Ion Collider. Motivated by these applications, we explore quantum machine learning for jet classification and present a permutation-invariant Quantum Graph Neural Network (QGNN) applied to particle-cloud representations of jets. We apply the…
 
-### 5. [Explaining Without Forgetting: Bridging Off-the-Shelf Detectors with a Multimodal LLM for Explainable Deepfake Detection](https://arxiv.org/abs/2611.35875)
-**Evlampios Apostolidis, Dimitrios Kaltsios, Vasileios Mezaris**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.35875) · [pdf](https://arxiv.org/pdf/2611.35875)  ·  relevance 30
-<br>matched: `large language model`, `llm`, `explainab`, `multimodal`
+### 5. [Where Modal Logic Meets Machine Learning: Graph Neural Networks](https://arxiv.org/abs/2612.02011)
+**Antti Kuusito, Carsten Lutz**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.02011) · [pdf](https://arxiv.org/pdf/2612.02011)  ·  relevance 33
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `transformer`
 
-> State-of-the-art deepfake detectors can be highly accurate but operate as black boxes, and their decisions are typically explained through saliency maps that show where a detector focuses but not why, leaving the interpretation to human experts. To explain decisions in natural language while retaining the forensic capability of such detectors, we propose EwF (Explaining without Forgetting), a detector-agnostic framework in which a frozen, off-the-shelf deepfake detector acts…
+> Graph neural networks (GNNs) are a popular graph learning model whose expressive power is closely linked to that of modal logic. In this survey, we provide an overview of the known connections between GNNs and modal logic. We cover expressive power, static analysis, verification, explanation, graph transformers, as well as expressive extensions that take GNNs beyond the Weisfeiler-Leman barrier.
 
-### 6. [J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds](https://arxiv.org/abs/2611.35165)
-**Pauline N\"asslander, Willem Verbeke, Adam Lilja, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.35165) · [pdf](https://arxiv.org/pdf/2611.35165)  ·  relevance 29
-<br>matched: `representation learning`, `self-supervised`, `foundation model`, `transformer`
+### 6. [Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging](https://arxiv.org/abs/2612.02201)
+**Simon L\'ecluse, Matthis Maillard, Th\'eo Estienne, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.02201) · [pdf](https://arxiv.org/pdf/2612.02201)  ·  relevance 29
+<br>matched: `neuroimaging`, `brain mri`, `foundation model`
 
-> Learning versatile representations from unlabelled LiDAR point clouds is crucial for systems that perceive and interact with physical environments. While joint-embedding predictive architectures (JEPAs) have had great success in images and video, prior work on self-supervised learning (SSL) for point clouds has largely focused on invariance-based methods. We address positional information leakage when adapting JEPA for point clouds and introduce a sparse deformable attention…
+> Content-based image retrieval (CBIR) holds immense potential as a tool for clinical decision support and as a core component of modern medical AI workflows. However, retrieving localized lesions remains a significant challenge: generalist foundation models struggle to isolate subtle pathological signals from surrounding healthy tissue, and existing evaluation standards lack the capacity to assess lesion-specific retrieval for localized abnormalities. To bridge this gap, we…
 
-### 7. [Neuro-Duo-MIL: A Dual-Branch DINOv3 Framework for Leakage-Aware Alzheimer's Disease Classification Using 2D MRI and Clinical Data](https://arxiv.org/abs/2611.37692)
-**Rafiul Arefeen Islam, Rihila Sumayya, Adib Ahmed, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.37692) · [pdf](https://arxiv.org/pdf/2611.37692)  ·  relevance 26
-<br>matched: `alzheimer`, `neurodegenerative`, `multimodal`
+### 7. [What sets the depth of a graph neural network on a power grid: topology, line weights and their arrangement](https://arxiv.org/abs/2612.00581)
+**Nikhil Ravi**  ·  `eess.SP`  ·  [abs](https://arxiv.org/abs/2612.00581) · [pdf](https://arxiv.org/pdf/2612.00581)  ·  relevance 27
+<br>matched: `graph neural network`, `graph neural`
 
-> Alzheimer's Disease (AD) is one of the most challenging neurodegenerative disorders to diagnose early. Most automated methods rely on a single modality, or on full 3D MRI volumes whose computational cost limits large-scale deployment. We present a subject-level multimodal framework combining axial and coronal 2D MRI slices with clinical and cognitive data. Two separate DINOv3 branches extract features from both views, while multi-instance learning and attention mechanisms…
+> Graph neural networks have been proposed for power flow and outage screening, with their number of layers chosen by trial. Each layer of a linear message-passing network that repeats the grid's Laplacian adds one degree to a polynomial filter in it; the depth such a network needs is therefore the order of a filter that approximates the inverse of the Laplacian. Classical approximation theory shows that this order grows as the square root of a condition number taken once the…
 
-### 8. [Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders](https://arxiv.org/abs/2611.36866)
-**Zhongyuan Liang, Thomas Hartvigsen, Irene Y. Chen, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.36866) · [pdf](https://arxiv.org/pdf/2611.36866)  ·  relevance 24
-<br>matched: `large language model`, `llm`, `interpretab`, `multimodal`
+### 8. [Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs](https://arxiv.org/abs/2612.01472)
+**Tim Stelzner, Marian Renz, Felix Igelbrink, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.01472) · [pdf](https://arxiv.org/pdf/2612.01472)  ·  relevance 24
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `explainab`
 
-> Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding. We thus introduce Modality-Aware Sparse Autoencoders (MA-SAE), an SAE architecture that separates vision-specific, text-specific, and cross-modal features to provide a visual…
+> 3D Semantic Scene Graphs (3DSSGs) are an essential representation for embodied AI, effectively modeling environments by combining geometry, semantics, and relational information. Such 3DSSGs can be inferred using specialized heterogeneous Graph Neural Networks (Heterogeneous GNNs (H-GNNs)) by integrating complex, multi-modal sensory observations, which are increasingly augmented with external knowledge graphs (KGs) to improve relational reasoning. However, the black-box…
 
-### 9. [MMPact: Autonomous Multimodal Context Compaction for LLM Agents](https://arxiv.org/abs/2611.36644)
-**Feng Luo, Yang Zhang, Yujian Liu, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2611.36644) · [pdf](https://arxiv.org/pdf/2611.36644)  ·  relevance 24
-<br>matched: `llm`, `agent`, `multimodal`
+### 9. [Same Patient, Same Disease: One Anatomy-Aware Embedding for 2D-3D Brain MRI Retrieval](https://arxiv.org/abs/2612.01945)
+**Anxin Guo, Bohan Zhan, Yu Fang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.01945) · [pdf](https://arxiv.org/pdf/2612.01945)  ·  relevance 23
+<br>matched: `neuroimaging`, `brain mri`, `retrieval-augmented`
 
-> LLM agents rely on context compaction to condense accumulating interaction trajectories into concise summaries for continued task execution within context limits. For multimodal agents, however, text-only summaries may discard visual details that are difficult to describe or whose relevance to follow-up tasks is not yet known. Retaining images with text can preserve these details, but requires deciding which images to retain and how to compress them within a limited token…
+> Retrieving relevant prior cases is a long-standing need in neuroimaging and increasingly the step that grounds retrieval-augmented medical AI in real patient data. For brain MRI, it serves two needs: finding earlier scans of the same patient, and finding other patients with a similar disease. These two notions of similarity diverge: brains that look nearly identical can carry different diagnoses. Both become harder when the query is a few 2D slices and the database holds 3D…
 
-### 10. [Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning](https://arxiv.org/abs/2611.36986)
-**Chenyi Xiong, Yan Zhang, Yueluan Huang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.36986) · [pdf](https://arxiv.org/pdf/2611.36986)  ·  relevance 23
-<br>matched: `representation learning`, `agent`, `multimodal`
+### 10. [Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models](https://arxiv.org/abs/2612.01883)
+**Simone Caldarella, Matteo Farina, Rahaf Aljundi, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.01883) · [pdf](https://arxiv.org/pdf/2612.01883)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `multimodal`
 
-> Learning high-quality multimodal entity representations is essential for advancing reasoning tasks such as multimodal knowledge graph completion (MMKGC). However, rigid alignment in existing fusion strategies can bias representations toward a dominant anchor modality, weakening fine-grained complementary cues and propagating noisy signals into relational reasoning. To address these limitations, we propose MANoR, a Multimodal Autonomous Negotiation framework for calibrated…
+> We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility preservation, and robustness to malicious inputs. Using TUTUS, we conduct a systematic evaluation of both training-free and post-training alignment strategies for…
 
-### 11. [RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?](https://arxiv.org/abs/2611.36109)
-**Abdullah Hamdi, Carlos Hinojosa**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2611.36109) · [pdf](https://arxiv.org/pdf/2611.36109)  ·  relevance 23
-<br>matched: `large language model`, `llm`, `segmentation`, `multimodal`
+### 11. [GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](https://arxiv.org/abs/2612.00323)
+**Marzieh Mehdizadeh, Nathan Brown, Ricardo Castro Garcia**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.00323) · [pdf](https://arxiv.org/pdf/2612.00323)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `agent`, `retrieval-augmented`
 
-> Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present…
+> Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier guides revisions to each spatial query plan. We evaluate GLIMPSE on GeoPlan-Bench, a benchmark of 291 requests, including 255 generated from…
 
-### 12. [How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?](https://arxiv.org/abs/2611.36621)
-**Megha Thukral, Yusuf Ali, Harish Haresamudram, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2611.36621) · [pdf](https://arxiv.org/pdf/2611.36621)  ·  relevance 22
-<br>matched: `foundation model`, `large language model`, `llm`, `medical imaging`, `multimodal`
+### 12. [Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents](https://arxiv.org/abs/2612.02456)
+**John Lau, Ziheng Tan, Chenyu Lu, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.02456) · [pdf](https://arxiv.org/pdf/2612.02456)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `agent`, `multimodal`
 
-> Multimodal Medical Large Language Models (MedLLMs) are increasingly being explored in various healthcare settings. So far, existing efforts have predominantly focused on integrating structured electronic health records (EHR) with medical imaging and text data. However, relatively little is known about the capability of such models to jointly leverage paired EHR data and physiological waveforms. This is particularly important given the broad real-world usage and availability…
+> Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across…
 
 
-<sub>Generated 2026-12-01 03:50 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-02 11:47 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-02](digests/2026-12-02.md) — 12 papers
 - [2026-12-01](digests/2026-12-01.md) — 12 papers
 - [2026-11-29](digests/2026-11-29.md) — 12 papers
 - [2026-11-28](digests/2026-11-28.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-03](digests/2026-10-03.md) — 12 papers
 - [2026-10-02](digests/2026-10-02.md) — 12 papers
 - [2026-10-01](digests/2026-10-01.md) — 12 papers
-- [2026-09-30](digests/2026-09-30.md) — 12 papers
 
-_…and 92 earlier digests in [`digests/`](digests/)._
+_…and 93 earlier digests in [`digests/`](digests/)._
 
 ---
 
