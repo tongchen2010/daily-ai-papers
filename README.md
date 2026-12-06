@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-05** · browse the full archive below.
+**Latest digest: 2026-12-06** · browse the full archive below.
 
 ## How it works
 
@@ -29,7 +29,7 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-05
+# arXiv AI/ML digest — 2026-12-06
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
@@ -106,12 +106,13 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 > Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii) a post-fix specificity collapse, where end-to-end agents achieve high pre-fix recall (74.84%-76.96%) but near-random post-fix…
 
 
-<sub>Generated 2026-12-05 21:17 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-06 21:16 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-06](digests/2026-12-06.md) — 12 papers
 - [2026-12-05](digests/2026-12-05.md) — 12 papers
 - [2026-12-04](digests/2026-12-04.md) — 12 papers
 - [2026-12-03](digests/2026-12-03.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-08](digests/2026-10-08.md) — 12 papers
 - [2026-10-07](digests/2026-10-07.md) — 12 papers
 - [2026-10-06](digests/2026-10-06.md) — 12 papers
-- [2026-10-04](digests/2026-10-04.md) — 12 papers
 
-_…and 96 earlier digests in [`digests/`](digests/)._
+_…and 97 earlier digests in [`digests/`](digests/)._
 
 ---
 
