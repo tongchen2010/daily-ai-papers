@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-10** · browse the full archive below.
+**Latest digest: 2026-12-11** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-10
+# arXiv AI/ML digest — 2026-12-11
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection](https://arxiv.org/abs/2612.12686)
-**Satoshi Kanno, Hiroki Goto, Yoshi-aki Shimada, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.12686) · [pdf](https://arxiv.org/pdf/2612.12686)  ·  relevance 31
+### 1. [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849)
+**Douaa Elagrari, Zineb Bouaziz, Seif Eddine Bouziane**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.15849) · [pdf](https://arxiv.org/pdf/2612.15849)  ·  relevance 39
 <br>matched: `graph neural network`, `graph neural`, `gnn`
 
-> Graph neural networks (GNNs) have achieved strong performance on graph-structured data, but standard message-passing architectures can struggle to distinguish structures with similar local neighborhoods. We introduce finite-power Laplacian moments derived from the Hodge Laplacian as multiscale, higher-order structural features for augmenting GNN representations. Unlike Betti numbers, which describe global topology, finite-power Laplacian moments retain information from…
+> Accurate short-term forecasting of particulate matter (PM2.5) and ground-level ozone (O3) is essential for effective air-quality management, yet PM2.5-O3 dynamics are governed by tightly coupled transport and photochemical processes that most forecasting models leave implicit and unverified. We propose ChemWind-GNN, a physics-guided, chemistry-aware graph neural network (GNN) for joint PM2.5 and O3 forecasting that makes these mechanisms explicit and testable. The framework…
 
-### 2. [PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale](https://arxiv.org/abs/2612.12226)
-**Christophe Thomassin, Mar\c{c}al Comajoan Cara, Margarita Geleta, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.12226) · [pdf](https://arxiv.org/pdf/2612.12226)  ·  relevance 27
-<br>matched: `foundation model`, `transformer`, `medical imaging`, `interpretab`, `multimodal`
+### 2. [DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection](https://arxiv.org/abs/2612.15572)
+**Narendra Natha Mishra, Yashwant Gutulla, Gourav Siddhad**  ·  `eess.SP`  ·  [abs](https://arxiv.org/abs/2612.15572) · [pdf](https://arxiv.org/pdf/2612.15572)  ·  relevance 39
+<br>matched: `alzheimer`, `dementia`, `transformer`
 
-> Precision medicine relies on integrating diverse patient data, including genetic variants, clinical phenotypes, and medical imaging, to inform personalized prevention, diagnosis, and treatment. However, learning general patient-level representations from these heterogeneous modalities remains challenging due to their high dimensionality and pervasive missingness. We propose Precision Medicine 1 (PM1), a multimodal foundation model that learns patient-level representations…
+> Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures overlap. Electroencephalography (EEG) is a non-invasive, low-cost modality well suited to support differential screening, but most deep architectures for EEG either operate in the temporal or the spectral domain, not both. We propose the…
 
-### 3. [Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models](https://arxiv.org/abs/2612.13392)
-**Fan Gao, Yahui Liu, Zhaoxing Zhang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.13392) · [pdf](https://arxiv.org/pdf/2612.13392)  ·  relevance 24
-<br>matched: `foundation model`, `large language model`, `llm`, `multimodal`
+### 3. [Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models](https://arxiv.org/abs/2612.15965)
+**Zhengqing Wang, Samuel Li, Pujith Kachana, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.15965) · [pdf](https://arxiv.org/pdf/2612.15965)  ·  relevance 33
+<br>matched: `representation learning`, `self-supervised`, `foundation model`
 
-> Recent multimodal large language models (MLLMs) can solve Olympiad-level reasoning problems from clean images yet struggle to read basic symbols and spatial relations in human-legible photographs. We term this mismatch between advanced reasoning and fragile visual perception the Perception-Reasoning Imbalance. To investigate this imbalance, we introduce Homework in the Wild (HIW-100), a benchmark comprising 100 homework problem groups that pair naturally captured student…
+> We propose Latent Attention Models, a novel self-supervised learning method for geometry- and motion-focused representations disentangled from appearance in videos. Going beyond latent action models (LAMs), we represent dense scene dynamics using a spatiotemporal array of latent tokens that directly encode the cross-frame attention maps computed in standard LAMs, thereby capturing dense correspondences. To prevent appearance leakage, we introduce two key techniques:…
 
-### 4. [Connectome-guided qubit layout for a quantum generative model of brain activity](https://arxiv.org/abs/2612.13528)
-**Milan Nemy**  ·  `quant-ph`  ·  [abs](https://arxiv.org/abs/2612.13528) · [pdf](https://arxiv.org/pdf/2612.13528)  ·  relevance 24
-<br>matched: `connectome`, `diffusion mri`, `functional mri`, `generative model`
+### 4. [Module Map-Assisted Double Metric Learning for Graph Construction in Graph Neural Network-Based Particle Tracking](https://arxiv.org/abs/2612.15804)
+**Chikara Oe, Jay Chan, Xiangyang Ju, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.15804) · [pdf](https://arxiv.org/pdf/2612.15804)  ·  relevance 29
+<br>matched: `graph neural network`, `graph neural`, `segmentation`
 
-> Near-term quantum processors couple each qubit to at most four neighbours, and a generative model that runs without routing can therefore represent only a small, fixed set of pairwise interactions. Which variables are placed on neighbouring qubits then becomes the central modelling decision. We show that independent prior knowledge about the data can guide this decision, using the human brain as a test case: white-matter connectivity measured by diffusion MRI determines…
+> Graph neural network-based pipelines have emerged as a prominent approach for particle tracking at the High-Luminosity Large Hadron Collider. They typically consist of three stages: graph construction, edge classification, and graph segmentation. Two complementary approaches are used for graph construction. The Module Map approach constructs candidate edges using a lookup table of allowed module-to-module connections, followed by geometric cuts derived from simulation. It is…
 
-### 5. [GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data](https://arxiv.org/abs/2612.12201)
-**Mohamed Maharoof, Alireza Daneshkhah, Amir Ghajar, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.12201) · [pdf](https://arxiv.org/pdf/2612.12201)  ·  relevance 21
-<br>matched: `graph neural network`, `graph neural`, `gnn`
+### 5. [The Role of Edge Geometry in Graph Neural Networks](https://arxiv.org/abs/2612.16705)
+**Thien Le, Melanie Weber**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.16705) · [pdf](https://arxiv.org/pdf/2612.16705)  ·  relevance 27
+<br>matched: `graph neural network`, `graph neural`
 
-> A DNA gyrase inhibitor antibiotic is a type of antibacterial drug that kills bacteria by blocking the DNA gyrase enzyme, which bacteria need to copy and repair their DNA. Discovering new drugs in this class is critically important because they offer a potent way to combat resistant bacterial infections, especially for Gram negative bacteria like E. coli, where many existing antibiotics are failing. In this study, we present a GNN GVAE pipeline applied as a case study for DNA…
+> Graph neural networks can exploit edge geometry both to enrich their input features through encodings and to guide message propagation. The former is a model-agnostic data augmentation step; the latter incorporates this structure into the network architecture. We investigate how these mechanisms compare and complement one another. Drawing on the higher-order structures characterized by augmented Forman curvature, we construct edge curvature profiles combining per-edge cycle…
 
-### 6. [Robustness in Foundation Models](https://arxiv.org/abs/2612.12299)
-**Ghassan AlRegib, Mohit Prabhushankar**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.12299) · [pdf](https://arxiv.org/pdf/2612.12299)  ·  relevance 21
-<br>matched: `self-supervised`, `foundation model`, `transformer`, `explainab`, `multimodal`
-
-> Foundation models have transformed artificial intelligence by providing general-purpose representations that can be adapted to a wide range of tasks and modalities. As these models become increasingly integrated into real-world systems, robustness can no longer be viewed as a single property evaluated at deployment. Instead, robustness emerges throughout the entire lifecycle of a foundation model, from pretraining and adaptation to deployment, monitoring, and human…
-
-### 7. [Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image](https://arxiv.org/abs/2612.12011)
-**Bhrij Patel, Soumya Suvra Ghosal, Ramasuri Narayanam, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.12011) · [pdf](https://arxiv.org/pdf/2612.12011)  ·  relevance 21
+### 6. [CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis](https://arxiv.org/abs/2612.15808)
+**Jingfeng Pan, Manuel Sch\"urch, Guoye Guan**  ·  `q-bio.QM`  ·  [abs](https://arxiv.org/abs/2612.15808) · [pdf](https://arxiv.org/pdf/2612.15808)  ·  relevance 27
 <br>matched: `large language model`, `llm`, `multimodal`
 
-> We propose Hierarchical Capability Diagnosis (HCD), a novel exploration strategy for diagnosing the visual question answering (VQA) capabilities of multimodal large language models (MLLMs). Given an image and a target MLLM, and with no labeled data, practitioners need to know which questions a target model answers reliably, which only sometimes, and which never. We formalize this problem as capability--reward discovery. It differs from failure discovery, which searches for…
+> Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenesis. Our framework, CellDev-LLM, serializes a short window of a cell's history (cell size, age and reporter-based gene expression assigned by cell identity) as text, optionally adds an image of the cell, extracts frozen embeddings from Gemma 3 4B and trains lightweight predictors on them. Using…
 
-### 8. [Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models](https://arxiv.org/abs/2612.13048)
-**Hao Fang, Mingzu Liu, Xiankai Lu, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.13048) · [pdf](https://arxiv.org/pdf/2612.13048)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `multimodal`
+### 7. [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](https://arxiv.org/abs/2612.17326)
+**Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, et al.**  ·  `cs.HC`  ·  [abs](https://arxiv.org/abs/2612.17326) · [pdf](https://arxiv.org/pdf/2612.17326)  ·  relevance 22
+<br>matched: `alzheimer`, `dementia`, `neurodegenerative`, `large language model`, `llm`
 
-> Fine-tuning multimodal large language models (MLLMs) on externally supplied data exposes them to backdoor attacks. Existing defenses based on spatial attention concentration struggle with distributed visual and textual triggers, while post-hoc purification requires an additional fine-tuning run. We observe that backdoor activation alters how deep attention heads allocate attention across system instructions, visual tokens, and user queries. This observation motivates…
+> Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases…
 
-### 9. [Interpretable Specifications for Sequential Refinement of LLM Output](https://arxiv.org/abs/2612.11784)
-**Samuel Chege Maina, Felermino D. M. A. Ali, Elizabeth A. Ankrah**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.11784) · [pdf](https://arxiv.org/pdf/2612.11784)  ·  relevance 21
+### 8. [Quantitative neuropathologic lesion measures enable identification of subgroups with frontal- or occipital-biased neurofibrillary tangle distributions and candidate genetic modifiers in Alzheimer's disease](https://arxiv.org/abs/2612.15587)
+**Lakmali Nadeesha Kumari Rathukohe Mudiyanselage, Jiangyue Zhu, Yuriko Katsumata, et al.**  ·  `q-bio.PE`  ·  [abs](https://arxiv.org/abs/2612.15587) · [pdf](https://arxiv.org/pdf/2612.15587)  ·  relevance 22
+<br>matched: `alzheimer`, `cortical`
+
+> The anatomical pattern of Alzheimer's disease neuropathologic change (ADNC) varies from person to person, yet the genetic factors influencing the distribution of neocortical ADNC remain poorly understood. We analyzed A$\beta$ amyloid plaque and neurofibrillary tangle (NFT) densities in eight brain regions from the University of Kentucky Alzheimer's Disease Research Center, and correlated the results with ADNC-associated gene variants. In a discovery cohort (n = 259) with…
+
+### 9. [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837)
+**Niki van Stein**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16837) · [pdf](https://arxiv.org/pdf/2612.16837)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `interpretab`
 
-> Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions despite high surface-level semantic similarity. Detecting drift is insufficient; effective deployment requires mechanisms to repair it. We introduce Specification-Guided Output Refinement (SGOR), which improves cross-lingual instruction compliance by…
+> Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what…
 
-### 10. [Multimodal large language models can match human raters when comparing the quality of photoacoustic images](https://arxiv.org/abs/2612.13242)
-**Janek Gr\"ohl, Bruna Cotrufo, Rakshana Murugan, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.13242) · [pdf](https://arxiv.org/pdf/2612.13242)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `multimodal`
+### 10. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347)
+**Kartik Narayan, Tian Cao, Zhen Yang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.17347) · [pdf](https://arxiv.org/pdf/2612.17347)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `agent`, `multimodal`
 
-> Multimodal large language models (MLLMs) increasingly read medical images, but photoacoustic (PA) images are rare in training data. We benchmarked eleven MLLMs on 436 human-labelled images from nine PA datasets, rating single images and comparing two versions of an object (two-alternative forced choice, 2AFC). The models named PA as the modality in only 6\% of answers, mostly taking it for ultrasound, MRI or CT. Rating single images, open models agreed weakly with human…
+> Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral…
 
-### 11. [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](https://arxiv.org/abs/2612.12434)
-**Jiahao Zhang (Fakhri), Shiyu Jiang (Fakhri), Xinyue Xu (Fakhri), et al.**  ·  `q-bio.BM`  ·  [abs](https://arxiv.org/abs/2612.12434) · [pdf](https://arxiv.org/pdf/2612.12434)  ·  relevance 20
-<br>matched: `foundation model`, `transformer`, `interpretab`
+### 11. [JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models](https://arxiv.org/abs/2612.16321)
+**Sule Bai, Ximan Liu, Shi-Yu Tian, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.16321) · [pdf](https://arxiv.org/pdf/2612.16321)  ·  relevance 21
+<br>matched: `foundation model`, `large language model`, `multimodal`
 
-> RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowing representations traceable across successive loops. Across 31 non-coding RNA…
+> Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model…
 
-### 12. [Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning](https://arxiv.org/abs/2612.13060)
-**Bastien Dussard (LAAS-RIS, LAAS), Guillaume Sarthou (LAAS-RIS, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.13060) · [pdf](https://arxiv.org/pdf/2612.13060)  ·  relevance 20
-<br>matched: `large language model`, `llm`, `agent`, `interpretab`, `explainab`
+### 12. [SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent](https://arxiv.org/abs/2612.16825)
+**Shijie Zhang, Zongjian Wu, Tong Zhang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.16825) · [pdf](https://arxiv.org/pdf/2612.16825)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `agent`, `multimodal`
 
-> For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and…
+> Vision-Language Models (VLMs) have achieved remarkable progress across a wide range of general-purpose tasks. However, their performance degrades significantly when applied to specialized domains such as sports, where professional domain knowledge is essential. Although a few datasets have been recently introduced for sports scenarios, they are limited by narrow task coverage and insufficient diversity in sports categories. To address these limitations, we introduce…
 
 
-<sub>Generated 2026-12-10 04:08 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-11 06:35 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-11](digests/2026-12-11.md) — 12 papers
 - [2026-12-10](digests/2026-12-10.md) — 12 papers
 - [2026-12-09](digests/2026-12-09.md) — 12 papers
 - [2026-12-08](digests/2026-12-08.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-12](digests/2026-10-12.md) — 12 papers
 - [2026-10-11](digests/2026-10-11.md) — 12 papers
 - [2026-10-10](digests/2026-10-10.md) — 12 papers
-- [2026-10-09](digests/2026-10-09.md) — 12 papers
 
-_…and 100 earlier digests in [`digests/`](digests/)._
+_…and 101 earlier digests in [`digests/`](digests/)._
 
 ---
 
