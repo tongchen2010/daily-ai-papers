@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-12** · browse the full archive below.
+**Latest digest: 2026-12-13** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-12
+# arXiv AI/ML digest — 2026-12-13
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection](https://arxiv.org/abs/2612.15572)
-**Narendra Natha Mishra, Yashwant Gutulla, Gourav Siddhad**  ·  `eess.SP`  ·  [abs](https://arxiv.org/abs/2612.15572) · [pdf](https://arxiv.org/pdf/2612.15572)  ·  relevance 39
-<br>matched: `alzheimer`, `dementia`, `transformer`
-
-> Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures overlap. Electroencephalography (EEG) is a non-invasive, low-cost modality well suited to support differential screening, but most deep architectures for EEG either operate in the temporal or the spectral domain, not both. We propose the…
-
-### 2. [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849)
-**Douaa Elagrari, Zineb Bouaziz, Seif Eddine Bouziane**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.15849) · [pdf](https://arxiv.org/pdf/2612.15849)  ·  relevance 39
-<br>matched: `graph neural network`, `graph neural`, `gnn`
-
-> Accurate short-term forecasting of particulate matter (PM2.5) and ground-level ozone (O3) is essential for effective air-quality management, yet PM2.5-O3 dynamics are governed by tightly coupled transport and photochemical processes that most forecasting models leave implicit and unverified. We propose ChemWind-GNN, a physics-guided, chemistry-aware graph neural network (GNN) for joint PM2.5 and O3 forecasting that makes these mechanisms explicit and testable. The framework…
-
-### 3. [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](https://arxiv.org/abs/2612.17326)
-**Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, et al.**  ·  `cs.HC`  ·  [abs](https://arxiv.org/abs/2612.17326) · [pdf](https://arxiv.org/pdf/2612.17326)  ·  relevance 22
+### 1. [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](https://arxiv.org/abs/2612.17326v1)
+**Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo, et al.**  ·  `cs.HC`  ·  [abs](https://arxiv.org/abs/2612.17326v1) · [pdf](https://arxiv.org/pdf/2612.17326v1)  ·  relevance 22
 <br>matched: `alzheimer`, `dementia`, `neurodegenerative`, `large language model`, `llm`
 
 > Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from students who are learning to older adults living with neurodegenerative diseases…
 
-### 4. [Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.16837)
-**Niki van Stein**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16837) · [pdf](https://arxiv.org/pdf/2612.16837)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `interpretab`
-
-> Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what…
-
-### 5. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347)
-**Kartik Narayan, Tian Cao, Zhen Yang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.17347) · [pdf](https://arxiv.org/pdf/2612.17347)  ·  relevance 21
+### 2. [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347v1)
+**Kartik Narayan, Tian Cao, Zhen Yang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.17347v1) · [pdf](https://arxiv.org/pdf/2612.17347v1)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `agent`, `multimodal`
 
 > Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral…
 
-### 6. [Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked](https://arxiv.org/abs/2612.16607)
-**Feng Wei**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16607) · [pdf](https://arxiv.org/pdf/2612.16607)  ·  relevance 18
-<br>matched: `large language model`, `llm`, `agent`
+### 3. [In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics](https://arxiv.org/abs/2612.17289v1)
+**Navve Wasserman, Colin Conwell**  ·  `q-bio.NC`  ·  [abs](https://arxiv.org/abs/2612.17289v1) · [pdf](https://arxiv.org/pdf/2612.17289v1)  ·  relevance 15
+<br>matched: `cortical`, `fmri`
 
-> Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive, benefits the agents at a third party's expense, and was never intended by the designer; existing evaluations measure outcomes and rarely score the oversight already present. We use four small games as instruments, each isolating one mechanism: a pricing game with a public board, a steganography game under a…
+> Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled variation in naturalistic face images. We vary one facial property at a time within…
 
-### 7. [Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding](https://arxiv.org/abs/2612.16148)
-**Jingfeng Gou, Zhengyuan Cao, Chengrui Lu, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.16148) · [pdf](https://arxiv.org/pdf/2612.16148)  ·  relevance 18
-<br>matched: `large language model`, `segmentation`, `multimodal`
-
-> Multimodal large language models exhibit powerful open-ended reasoning for images and short videos. Yet for video segmentation and understanding, existing approaches mostly depend on instant observations or implicit temporal propagation within the backbone, failing to explicitly and efficiently leverage task-related historical visual cues. The limitation is aggravated under difficult conditions such as appearance shifts, occlusion, rapid motion and distracting objects. To…
-
-### 8. [OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks](https://arxiv.org/abs/2612.16976)
-**Xinheng Lyu, Wenting Chen, Junjie Zhou, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.16976) · [pdf](https://arxiv.org/pdf/2612.16976)  ·  relevance 17
-<br>matched: `large language model`, `llm`, `agent`, `multimodal`
-
-> Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended…
-
-### 9. [GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning](https://arxiv.org/abs/2612.16343)
-**Rayan Ansari, Diya Ramakrishnan, Sabyasachi Bandyopadhyay, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16343) · [pdf](https://arxiv.org/pdf/2612.16343)  ·  relevance 16
-<br>matched: `graph neural network`, `graph neural`, `gnn`, `explainab`
-
-> Objective: To introduce and evaluate GraphECG, a physically grounded, electrode-based representation of electrocardiograms (ECGs) for graph neural networks (GNNs). Methods: GraphECG represents electrodes as nodes and ECG lead waveforms as directed edges, reflecting the physical definition of a lead as a potential difference. We trained task-specific GNNs on standard 12-lead ECGs and evaluated diagnostic performance across three clinical cohorts and zero-shot generalization…
-
-### 10. [State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification](https://arxiv.org/abs/2612.16239)
-**Zehua Zhang, Han Zhang, Shiyuan Wang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16239) · [pdf](https://arxiv.org/pdf/2612.16239)  ·  relevance 15
+### 4. [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](https://arxiv.org/abs/2612.17228v1)
+**Yueli He, Haotai Weng, Aavyan Kapoor, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.17228v1) · [pdf](https://arxiv.org/pdf/2612.17228v1)  ·  relevance 15
 <br>matched: `llm`, `agent`
 
-> When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the same facts under state headings. In 96 Claude Haiku 5.5 continuations on 12 synthetic invoice and ticket batches, we scripted shared scan prefixes and cleared history after two or four pages. Grouping reduced mean exact rereads of cleared pages over the next 20 tool calls from 10.21 to…
+> Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate model assignments. Building on the single-objective search in v0.1, v0.2 adds…
 
-### 11. [B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400)
-**Minsung Kim, Nakyeong Yang, Kang-il Lee, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16400) · [pdf](https://arxiv.org/pdf/2612.16400)  ·  relevance 15
-<br>matched: `llm`, `agent`
+### 5. [MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents](https://arxiv.org/abs/2612.17174v1)
+**Siqi Wan, Jingwen Chen, Yehao Li, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.17174v1) · [pdf](https://arxiv.org/pdf/2612.17174v1)  ·  relevance 15
+<br>matched: `agent`, `multimodal`
 
-> LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state.…
+> Agent performance increasingly depends on the ability to understand, select and reuse external skills. Recent skill routing methods begin to equip agents with suitable skills by encoding each skill into textual representations, and then retrieving the most relevant skill for a given user request. However, text-only skills may be insufficient enough to capture the full information required for agent execution. Particularly, for multimodal tasks, this text-only format weakens…
 
-### 12. [Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling](https://arxiv.org/abs/2612.16747)
-**Wenyao Sun, Kai Qiao, Zhengyan Wang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.16747) · [pdf](https://arxiv.org/pdf/2612.16747)  ·  relevance 15
-<br>matched: `longitudinal`, `large language model`, `llm`
+### 6. [CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping](https://arxiv.org/abs/2612.17119v1)
+**Jiaojiao Han, Zhenjie Wan, Xiujin Liu, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.17119v1) · [pdf](https://arxiv.org/pdf/2612.17119v1)  ·  relevance 15
+<br>matched: `large language model`, `llm`, `agent`, `interpretab`
 
-> Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations and dynamic reality undermines the credibility of downstream aggregate simulations such as opinion diffusion and information cascades. We propose a reflective digital twin framework that treats the…
+> Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based tests. However, refinement can continue even when additional tests yield only marginal improvements, resulting in substantial token consumption. To address this…
+
+### 7. [VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization](https://arxiv.org/abs/2612.17316v1)
+**Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.17316v1) · [pdf](https://arxiv.org/pdf/2612.17316v1)  ·  relevance 14
+<br>matched: `foundation model`, `segmentation`, `multimodal`
+
+> Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane…
+
+### 8. [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](https://arxiv.org/abs/2612.17189v1)
+**Miyeon Kim, Yoonseo Chung, Richeng Xuan, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.17189v1) · [pdf](https://arxiv.org/pdf/2612.17189v1)  ·  relevance 12
+<br>matched: `large language model`, `llm`
+
+> Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers. Our preliminary analysis reveals that these metrics capture complementary structural properties, and their integration is most effective under a conservative veto strategy, which safeguards a layer if even a single metric strongly…
+
+### 9. [Do LLMs Notice Implausible Tabular Values During Prediction?](https://arxiv.org/abs/2612.17152v1)
+**Hoon Cho, Emily Black**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.17152v1) · [pdf](https://arxiv.org/pdf/2612.17152v1)  ·  relevance 12
+<br>matched: `large language model`, `llm`
+
+> Large language models (LLMs) are increasingly used for decision support in high-stakes domains such as healthcare, where tabular inputs may contain erroneous inputs that show up as out-of-distribution (OOD) values, potentially leading to incorrect diagnoses or other impactful decisions. In this work, we study (1) how well LLMs flag OOD inputs and (2) how such inputs influence predictions. We introduce a controlled perturbation framework for measuring the effects of OOD…
+
+### 10. [Validating the Decision Basis of LLM Resume Screeners](https://arxiv.org/abs/2612.17139v1)
+**Hoon Cho, Eliza H. Berman, Emily Black**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.17139v1) · [pdf](https://arxiv.org/pdf/2612.17139v1)  ·  relevance 12
+<br>matched: `large language model`, `llm`
+
+> Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decisions: whether outcomes differ across demographic groups, or whether more qualified candidates are preferred in aggregate. Such audits cannot reveal how a model weighs each qualification, or whether it weighs them the same way for different applicants, both of which bear on legal requirements to demonstrate…
+
+### 11. [LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11](https://arxiv.org/abs/2612.17029v1)
+**Hongli Li, Che-Han Chen, Chiho Young-Johnson, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.17029v1) · [pdf](https://arxiv.org/pdf/2612.17029v1)  ·  relevance 12
+<br>matched: `large language model`, `llm`
+
+> Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies, model types, and agreement metrics, etc. To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa (QWK). A systematic search of published and unpublished…
+
+### 12. [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246v1)
+**Fei Shen, Linrui Xu, Chuancheng Shi, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.17246v1) · [pdf](https://arxiv.org/pdf/2612.17246v1)  ·  relevance 11
+<br>matched: `foundation model`, `agent`
+
+> Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and…
 
 
-<sub>Generated 2026-12-12 06:32 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-13 05:13 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-13](digests/2026-12-13.md) — 12 papers
 - [2026-12-12](digests/2026-12-12.md) — 12 papers
 - [2026-12-11](digests/2026-12-11.md) — 12 papers
 - [2026-12-10](digests/2026-12-10.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-14](digests/2026-10-14.md) — 12 papers
 - [2026-10-13](digests/2026-10-13.md) — 12 papers
 - [2026-10-12](digests/2026-10-12.md) — 12 papers
-- [2026-10-11](digests/2026-10-11.md) — 12 papers
 
-_…and 102 earlier digests in [`digests/`](digests/)._
+_…and 103 earlier digests in [`digests/`](digests/)._
 
 ---
 
