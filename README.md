@@ -106,7 +106,7 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 > Participatory sensing can extend urban observation beyond fixed monitoring infrastructure, but coordinating sensing needs with distributed participant mobility under changing urban conditions remains challenging. We present CoSense, a framework for participatory sensing in cities, using role-specific large language model (LLM) agents to coordinate route generation, participant recruitment, and plan adaptation under explicit mobility and environmental constraints. We evaluate…
 
 
-<sub>Generated 2026-12-16 06:33 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-16 21:44 UTC via the arXiv API.</sub>
 
 ---
 
