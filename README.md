@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-15** · browse the full archive below.
+**Latest digest: 2026-12-16** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-15
+# arXiv AI/ML digest — 2026-12-16
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](https://arxiv.org/abs/2612.22002)
-**Wei Zhang, Chengjin Li, Guanlin Huang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.22002) · [pdf](https://arxiv.org/pdf/2612.22002)  ·  relevance 32
-<br>matched: `neuroimaging`, `diffusion mri`, `large language model`, `llm`, `agent`
+### 1. [SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning](https://arxiv.org/abs/2612.24215)
+**Federico Cocchi, Virginia Negri, Brayan Impata**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.24215) · [pdf](https://arxiv.org/pdf/2612.24215)  ·  relevance 25
+<br>matched: `representation learning`, `medical imaging`, `multimodal`
 
-> Diffusion MRI (dMRI) is essential for characterizing white-matter connectivity and brain tissue microstructure, supporting a wide range of neuroscientific and clinical investigations. However, dMRI analysis involves complex computational workflows spanning data preprocessing, tissue modeling, connectivity analysis, and result interpretation, whose execution requires substantial domain expertise and coordination across heterogeneous software tools. Here, we introduce…
+> Grounded multimodal systems presuppose that the evidence they consume is mutually supporting--that visual and textual elements describing the same entity agree. Verifying that this holds is a fundamental challenge in any domain where structured metadata accompanies visual content, from e-commerce product pages and digital publishing to medical imaging catalogs. We study the problem in e-commerce, where product images, titles, bullet points, and descriptions must remain…
 
-### 2. [Higher-order Graph Neural Networks for Maximum Constraint Satisfaction](https://arxiv.org/abs/2612.20570)
-**Yingzhi Tao**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.20570) · [pdf](https://arxiv.org/pdf/2612.20570)  ·  relevance 31
-<br>matched: `graph neural network`, `graph neural`, `gnn`
+### 2. [NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions](https://arxiv.org/abs/2612.23873)
+**Hyunwoo Seo, Byeongyeon So, Jiwon Kim, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.23873) · [pdf](https://arxiv.org/pdf/2612.23873)  ·  relevance 23
+<br>matched: `cortical`, `foundation model`, `transformer`
 
-> Constraint satisfaction problems (CSPs) provide a general framework for problems in which assignments must satisfy a set of constraints, while MAX-CSP seeks to satisfy as many constraints as possible. Graph neural networks such as RUN-CSP offer a learning-based approach to these problems, but standard message-passing GNNs have expressive limitations associated with the one-dimensional Weisfeiler-Leman test and store information mainly at individual variables. Inspired by…
+> Electroencephalography (EEG) is central to brain-computer interfaces (BCIs) and many clinical applications, measuring electrical brain activity. Recently, EEG foundation models have gained attention as task-agnostic, universal representation learners, addressing heterogeneity across tasks and datasets. However, prior work largely focuses on handling signals with diverse formats and often overlooks signal acquisition challenges, including low signal-to-noise ratios (SNR),…
 
-### 3. [Kirchhoff-inspired Graph Neural Network for Building Energy Modeling](https://arxiv.org/abs/2612.22185)
-**Leandro Von Krannichfeldt, Vinay Sharma, J\'an Drgo\v{n}a, et al.**  ·  `eess.SY`  ·  [abs](https://arxiv.org/abs/2612.22185) · [pdf](https://arxiv.org/pdf/2612.22185)  ·  relevance 31
-<br>matched: `graph neural network`, `graph neural`, `gnn`
+### 3. [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)
+**Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.22966) · [pdf](https://arxiv.org/pdf/2612.22966)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `agent`, `retrieval-augmented`
 
-> Accurate multi-zone indoor temperature prediction supports energy-efficient building operation, but requires capturing thermal interactions whose effective behavior is difficult to specify in real buildings. Building topology identifies which zones exchange heat, while outdoor conditions, solar radiation, HVAC systems, and occupancy contribute through distinct physical mechanisms. Representing a building as a graph captures its connectivity, but does not by itself describe…
+> To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level…
 
-### 4. [Self-Supervised Hierarchical Representation Learning for Neurological Outcome Prediction from Single-Timepoint EEG After Cardiac Arrest](https://arxiv.org/abs/2612.22095)
-**Nabil Hezil, Ahmed Bouridane, Ahcene Bounceur, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.22095) · [pdf](https://arxiv.org/pdf/2612.22095)  ·  relevance 29
-<br>matched: `representation learning`, `self-supervised`, `transformer`, `multimodal`
+### 4. [Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2612.24433)
+**Zeping Li, Martin Bell, Fang Chen, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.24433) · [pdf](https://arxiv.org/pdf/2612.24433)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `multimodal`
 
-> Electroencephalography (EEG) is central to multimodal neuroprognostication after cardiac arrest, yet clinical deep learning deployment is constrained by heterogeneous montages, variable recording durations, missing clinical metadata, and the absence of continuous multi-day recordings. We present a three-level hierarchical self-supervised framework to predict poor neurological outcome from single-timepoint post-ROSC EEG recordings combined with routine clinical variables. At…
+> Real-world design requires arranging elements in appropriate spatial configurations so that the resulting composition is both geometrically coherent and semantically expressive. Human observers naturally group spatially proximate elements into perceptual wholes, allowing meaning to emerge from their composition. Multimodal Large Language Models (MLLMs) are rapidly reshaping design workflows, yet their ability to generate and understand such compositional designs has not been…
 
-### 5. [Graph Neural Network-based Quantification of the Reserve Capacity of Steel Beams](https://arxiv.org/abs/2612.22307)
-**Sergei Garmaev, Yasser El Kouhen, Tianyu Gu, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.22307) · [pdf](https://arxiv.org/pdf/2612.22307)  ·  relevance 27
-<br>matched: `graph neural network`, `graph neural`
+### 5. [CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation](https://arxiv.org/abs/2612.23734)
+**Nam Hyeon-Woo, Wenbin Ouyang, Ciprian Corneanu**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.23734) · [pdf](https://arxiv.org/pdf/2612.23734)  ·  relevance 21
+<br>matched: `llm`, `interpretab`, `multimodal`
 
-> Steel structures are prone to inelastic local instabilities that cause deterioration in their strength and stiffness. To inform decisions on whether deformed steel members can remain in service in the aftermath of extreme events, this work develops a deep learning-based framework that quantifies the reserve capacity of hot-rolled wide-flange steel beams directly from point cloud data capturing their deformed shapes due to local buckling. A dataset of wide-flange steel beams…
+> Subject-driven generation (SDG) evaluation using multi-modal LLMs (MLLMs) provides better interpretability and stronger alignment with human judgment than traditional embedding-based methods. However, MLLM-as-a-Judge scores are limited in differentiating between error and error-free SDG images. In this paper, we propose CompJudge, which overcomes these limitations by introducing comparative capabilities to MLLM-as-a-Judge and recalibrating scores based on comparison results.…
 
-### 6. [Self-supervised deep learning methods for medical image analysis](https://arxiv.org/abs/2612.20710)
-**Aiham Taleb**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.20710) · [pdf](https://arxiv.org/pdf/2612.20710)  ·  relevance 26
-<br>matched: `representation learning`, `self-supervised`, `medical imaging`, `interpretab`, `multimodal`
+### 6. [Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models](https://arxiv.org/abs/2612.24609)
+**Fan Xu, Yahanaa Mathansingh, Luis A. Leiva**  ·  `cs.IR`  ·  [abs](https://arxiv.org/abs/2612.24609) · [pdf](https://arxiv.org/pdf/2612.24609)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `multimodal`
 
-> Deep learning has been widely applied across many domains, mainly for its ability to learn representations from raw data. However, its success has largely depended on the availability of large annotated datasets, a requirement that is difficult to fulfil in domains such as medical imaging. Expert annotation of multimodal patient data at scale is expensive, time-consuming, and non-trivial, which limits the extension of deep learning to clinically relevant use cases.…
+> Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches operate primarily in a shared multimodal embedding space to perform CIR tasks, this paper empirically investigates a generative single-modality formulation for cultural heritage collections. Using a CIR benchmark designed for Galleries, Libraries, Archives, and Museums…
 
-### 7. [Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](https://arxiv.org/abs/2612.21306)
-**Jun-Hyeok Ha, Dongil Kim, Bogeon Kim, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.21306) · [pdf](https://arxiv.org/pdf/2612.21306)  ·  relevance 24
-<br>matched: `representation learning`, `interpretab`, `explainab`
+### 7. [NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112)
+**Borun Shi, Alfred Clemedtson**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.25112) · [pdf](https://arxiv.org/pdf/2612.25112)  ·  relevance 20
+<br>matched: `graph neural network`, `graph neural`, `foundation model`, `transformer`
 
-> Reinforcement learning policies are optimized from finite experience, making reliable and consistent inference difficult in poorly covered states. We propose a novel inference framework combining contrastive representation learning with semantic state substitution and evaluate it on portfolio allocation. We introduce an inference-oriented representation learning framework that jointly aligns semantic similarity, latent-space geometry, and the reuse of training experience. We…
+> Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are bottlenecked by expressiveness, or require significant end-user expertise. Recent advances in prior-data fitted networks on tabular data have revolutionized classification…
 
-### 8. [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](https://arxiv.org/abs/2612.19234)
-**Jinhao Song, Shan Liang, Yiqun Yue, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.19234) · [pdf](https://arxiv.org/pdf/2612.19234)  ·  relevance 23
-<br>matched: `large language model`, `llm`, `agent`, `multimodal`
+### 8. [Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives](https://arxiv.org/abs/2612.23292)
+**Qingsong Xu, Yao Li, Jonathan L. Bamber, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.23292) · [pdf](https://arxiv.org/pdf/2612.23292)  ·  relevance 20
+<br>matched: `foundation model`, `agent`, `multimodal`
 
-> Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a…
+> As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across…
 
-### 9. [SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion](https://arxiv.org/abs/2612.19797)
-**Parthiv Sen, Sadia Hussain, Biplab Banerjee**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.19797) · [pdf](https://arxiv.org/pdf/2612.19797)  ·  relevance 23
-<br>matched: `self-supervised`, `transformer`, `interpretab`, `mamba`
+### 9. [Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games](https://arxiv.org/abs/2612.23339)
+**Ruiyang Xu, Shimeng Dai, Xinyu Qiu, et al.**  ·  `cs.CR`  ·  [abs](https://arxiv.org/abs/2612.23339) · [pdf](https://arxiv.org/pdf/2612.23339)  ·  relevance 18
+<br>matched: `large language model`, `llm`, `agent`
 
-> Hyperspectral image classification (HSIC) is limited by the scarcity and cost of pixel-level labels, despite the high dimensionality and spectral redundancy of the data. Yet recent CNN-based, transformer-based, and Mamba-based advances remain predominantly supervised. We introduce SIGMA, a self-supervised dual-branch spectral-spatial Mamba encoder that decouples spatial and spectral tokenization and hierarchically fuses both streams using learnable gates within each encoder…
+> Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-call enforcement as a two-player safety game and learns intervention strategies through self-play and…
 
-### 10. [Lifted Geometry-Aligned GNNs for Max-k-Cut](https://arxiv.org/abs/2612.22340)
-**Yeqing Qiu, Ye Xue, Akang Wang, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.22340) · [pdf](https://arxiv.org/pdf/2612.22340)  ·  relevance 21
-<br>matched: `graph neural network`, `graph neural`, `gnn`
+### 10. [Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials](https://arxiv.org/abs/2612.23428)
+**Xiaodi Li, Sai Vuruma, Sunyang Fu, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.23428) · [pdf](https://arxiv.org/pdf/2612.23428)  ·  relevance 18
+<br>matched: `alzheimer`, `longitudinal`, `agent`, `interpretab`
 
-> Max-$k$-Cut is a fundamental NP-hard combinatorial optimization problem. Although learning methods have shown promise, generic architectures often overlook the underlying problem geometry, potentially limiting generalization, while some approaches require costly instance-specific adaptation at inference. In this paper, we introduce a family of KL divergences with node-specific weights for probability simplex relaxation, capturing node heterogeneity in the objective while…
+> Objective: To develop and evaluate an agentic AI framework for optimizing clinical trial eligibility by integrating protocol information, real-world feasibility, and treatment-outcome heterogeneity, using Alzheimer's disease trial NCT00428389 and Mayo Clinic data. Methods: We adapted the trial to longitudinal medication trajectories, defining donepezil-only, donepezil-to-rivastigmine switching, and rivastigmine-only cohorts. Criteria were classified as strict inclusion,…
 
-### 11. [Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal](https://arxiv.org/abs/2612.06669)
-**James Yu, Alexander Asturias, Bhavya R. Shah**  ·  `eess.IV`  ·  [abs](https://arxiv.org/abs/2612.06669) · [pdf](https://arxiv.org/pdf/2612.06669)  ·  relevance 21
-<br>matched: `connectome`, `diffusion mri`
+### 11. [A multi-sequence MRI foundation model for rectal cancer assessment](https://arxiv.org/abs/2612.23765)
+**Jia Yu, Qiong Ma, Liheng Liu, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.23765) · [pdf](https://arxiv.org/pdf/2612.23765)  ·  relevance 18
+<br>matched: `foundation model`, `transformer`, `medical imaging`, `multimodal`
 
-> Multi-shell diffusion magnetic resonance imaging (MRI) provides information about tissue microstructure and white-matter connections, however, dense angular sampling requires multiple acquisitions and sampling methods and parameters may differ between institutions. Conventional spherical harmonic interpolation estimates the signal between measured gradient directions with fixed, predefined basis functions: it constrains what can be represented, degrades when sampling is…
+> Rectal magnetic resonance imaging (MRI) guides rectal cancer management, yet qualitative interpretation suffers from inter-observer variability, while existing models remain task-specific or lack staging specificity. Here we present RectalFM, a disease-focused vision--language foundation model pretrained on 21,626 routine rectal MRI examinations and reports using hierarchical multi-sequence aggregation, multimodal supervision and random sequence dropout. Across 1,646…
 
-### 12. [When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](https://arxiv.org/abs/2612.19153)
-**Liam Chalcroft**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.19153) · [pdf](https://arxiv.org/pdf/2612.19153)  ·  relevance 21
-<br>matched: `brain mri`, `agent`
+### 12. [Coordinated Participatory Sensing in Cities through Large Language Model Agents](https://arxiv.org/abs/2612.23952)
+**Xusen Guo, Mingxing Peng, Hai Yang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.23952) · [pdf](https://arxiv.org/pdf/2612.23952)  ·  relevance 18
+<br>matched: `large language model`, `llm`, `agent`
 
-> Reinforcement learning (RL) can improve vision-language models (VLMs) that use visual tools, but a gain measured with tools available need not come from the tools. We study brain MRI lesion localisation: a 4B VLM reads one 2D slice, may run Python on its pixels for up to seven turns, and then answers with boxes and confidences. On the external NOVA benchmark, the tool benefit (AP@0.3 with minus without tools) rises from 2.5 points after supervised fine-tuning to 11.0 after…
+> Participatory sensing can extend urban observation beyond fixed monitoring infrastructure, but coordinating sensing needs with distributed participant mobility under changing urban conditions remains challenging. We present CoSense, a framework for participatory sensing in cities, using role-specific large language model (LLM) agents to coordinate route generation, participant recruitment, and plan adaptation under explicit mobility and environmental constraints. We evaluate…
 
 
-<sub>Generated 2026-12-15 10:48 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-16 06:33 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-16](digests/2026-12-16.md) — 12 papers
 - [2026-12-15](digests/2026-12-15.md) — 12 papers
 - [2026-12-14](digests/2026-12-14.md) — 12 papers
 - [2026-12-13](digests/2026-12-13.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-17](digests/2026-10-17.md) — 12 papers
 - [2026-10-16](digests/2026-10-16.md) — 12 papers
 - [2026-10-15](digests/2026-10-15.md) — 12 papers
-- [2026-10-14](digests/2026-10-14.md) — 12 papers
 
-_…and 105 earlier digests in [`digests/`](digests/)._
+_…and 106 earlier digests in [`digests/`](digests/)._
 
 ---
 
