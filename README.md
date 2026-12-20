@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-19** · browse the full archive below.
+**Latest digest: 2026-12-20** · browse the full archive below.
 
 ## How it works
 
@@ -29,7 +29,7 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-19
+# arXiv AI/ML digest — 2026-12-20
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
@@ -106,12 +106,13 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 > Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA…
 
 
-<sub>Generated 2026-12-19 17:38 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-20 17:46 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-20](digests/2026-12-20.md) — 12 papers
 - [2026-12-19](digests/2026-12-19.md) — 12 papers
 - [2026-12-18](digests/2026-12-18.md) — 12 papers
 - [2026-12-17](digests/2026-12-17.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-21](digests/2026-10-21.md) — 12 papers
 - [2026-10-20](digests/2026-10-20.md) — 12 papers
 - [2026-10-19](digests/2026-10-19.md) — 12 papers
-- [2026-10-18](digests/2026-10-18.md) — 12 papers
 
-_…and 109 earlier digests in [`digests/`](digests/)._
+_…and 110 earlier digests in [`digests/`](digests/)._
 
 ---
 
