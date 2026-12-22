@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-21** · browse the full archive below.
+**Latest digest: 2026-12-22** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-21
+# arXiv AI/ML digest — 2026-12-22
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis](https://arxiv.org/abs/2612.30026)
-**Teng Zhang, Boxiao Yu, Wei Shao, et al.**  ·  `eess.IV`  ·  [abs](https://arxiv.org/abs/2612.30026) · [pdf](https://arxiv.org/pdf/2612.30026)  ·  relevance 30
-<br>matched: `alzheimer`, `neuroimaging`, `cortical`, `longitudinal`, `transformer`
+### 1. [Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures](https://arxiv.org/abs/2612.31555)
+**Ruiheng Yu, Martin Katzman, Alexandria Greifenberger, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.31555) · [pdf](https://arxiv.org/pdf/2612.31555)  ·  relevance 63
+<br>matched: `neuroimaging`, `fmri`, `graph neural network`, `graph neural`, `gnn`, `interpretab`
 
-> Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease. However, repeated PET scans are costly and expose participants to additional ionizing radiation. In this work, we investigated whether baseline tau PET images and longitudinal measures of plasma phosphorylated tau at threonine 217 (p-tau217) could be used to synthesize follow-up cortical tau PET maps. We developed a plasma-guided vertex-level…
+> Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep quality, anxiety, age) for depression screening. Using the Cam-CAN…
 
-### 2. [Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model](https://arxiv.org/abs/2612.30321)
-**Shuting Xu, Weidong Guo, Yangyang Li, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.30321) · [pdf](https://arxiv.org/pdf/2612.30321)  ·  relevance 29
-<br>matched: `brain mri`, `foundation model`, `segmentation`, `multimodal`
+### 2. [Alzheimer's Disease Detection from Resting-State fMRI via Individualized Geometric Source Separation and Quantum Spatiotemporal Learning](https://arxiv.org/abs/2612.33872)
+**Chia-Hsiang Lin, Shih-Min Hsu, Ya-Ning Chang, et al.**  ·  `eess.IV`  ·  [abs](https://arxiv.org/abs/2612.33872) · [pdf](https://arxiv.org/pdf/2612.33872)  ·  relevance 36
+<br>matched: `alzheimer`, `neuroimaging`, `fmri`, `medical imaging`
 
-> We show that a frozen generalist multimodal language model (e.g., GPT) can solve 3D brain MRI segmentation and classification out of the box, without task-specific training, labeled examples, or external medical predictors. Rather than predicting voxel maps or diagnoses directly from raw images, we give the model a 3D volume and a Python interpreter inside a simple offline sandbox, where it inspects 2D slices, writes and executes classical 3D image-processing code, and…
+> Timely detection of Alzheimer's disease (AD) can support earlier treatment evaluation. Resting-state functional magnetic resonance imaging (rs-fMRI) reveals how activity in distant brain regions fluctuates together, a pattern that can change in AD. To model these interactions for AD detection, we propose GeoQuanAD, which complements local convolutional feature extraction by coupling encoded spatiotemporal features through quantum entanglement. We term this approach…
 
-### 3. [From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model](https://arxiv.org/abs/2612.29697)
-**Ricardo Santana, Ekaterina Torubarova, Julia Udden, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.29697) · [pdf](https://arxiv.org/pdf/2612.29697)  ·  relevance 27
-<br>matched: `fmri`, `foundation model`, `multimodal`
+### 3. [RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities](https://arxiv.org/abs/2612.32389)
+**Anant Mehta, Vicente Balmaseda, Xiyuan Wei, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.32389) · [pdf](https://arxiv.org/pdf/2612.32389)  ·  relevance 33
+<br>matched: `self-supervised`, `foundation model`, `medical imaging`
 
-> In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether such a model transfers to live dialogue by adapting TRIBE v2 to a dataset of unscripted participant-confederate conversations, with separate audio streams for the two speakers. Given the same text, audio, and video features,…
+> We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities. RADEO is pretrained on a curated dataset of about 60 million 2D medical images spanning 14 imaging categories organized into 10 broad imaging families, without using any form of external supervision. To advance toward general-purpose medical imaging intelligence, we develop a unified architecture with two key components:…
 
-### 4. [Self-supervised Diffractive Representation Learning for Universal Pre-sensor Computing](https://arxiv.org/abs/2612.29804)
-**Jikai Gao, Nanxing Chen, Yuxiang Sun, et al.**  ·  `physics.optics`  ·  [abs](https://arxiv.org/abs/2612.29804) · [pdf](https://arxiv.org/pdf/2612.29804)  ·  relevance 26
-<br>matched: `representation learning`, `self-supervised`, `segmentation`
+### 4. [A generalisable foundation model of human electrophysiology with a shared cortical representation](https://arxiv.org/abs/2612.34320)
+**Qinfan Xiao, Zheqi Yuan, Jimin Zhuang, et al.**  ·  `q-bio.NC`  ·  [abs](https://arxiv.org/abs/2612.34320) · [pdf](https://arxiv.org/pdf/2612.34320)  ·  relevance 29
+<br>matched: `cortical`, `representation learning`, `self-supervised`, `foundation model`
 
-> Diffractive networks offered a promising route towards edge intelligence by enabling fast pre-sensor optical information processing. However, these free-space optics are typically designed for a specific functionality and fixed upon fabrication while completely failing on other tasks. This paper reports a masked-autoencoder-based representation learning framework that allows diffractive networks to obtain versatile visual representations that broadly apply to general vision…
+> Electroencephalography (EEG), magnetoencephalography (MEG) and intracranial electroencephalography (iEEG) provide different projections of the same underlying cortical activity. Limited data and scarce annotations constrain modelling within any single recording system, while aligning recordings across systems traditionally requires biophysical source models built from costly individual anatomy. These obstacles hinder generalisable representation learning across diverse…
 
-### 5. [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](https://arxiv.org/abs/2612.31328)
-**Ethan Mendes, Syrine Belakaria, Alan Ritter, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.31328) · [pdf](https://arxiv.org/pdf/2612.31328)  ·  relevance 24
-<br>matched: `self-supervised`, `large language model`, `llm`, `agent`
+### 5. [MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models](https://arxiv.org/abs/2612.33049)
+**Zhancheng Guo (Central Conservatory of Music, Tsinghua University), Congren Dai (Central Conservatory of Music, et al.**  ·  `cs.SD`  ·  [abs](https://arxiv.org/abs/2612.33049) · [pdf](https://arxiv.org/pdf/2612.33049)  ·  relevance 25
+<br>matched: `representation learning`, `large language model`, `llm`, `multimodal`
 
-> Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play…
+> Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory. Existing methods make substantial progress in short-clip alignment, but preserving full-song detail, understanding complex queries and constructing high-quality supervision remain key challenges. We present MUUNE (MUsic UNderstanding Embedding), which…
 
-### 6. [AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents](https://arxiv.org/abs/2612.30089)
-**Rui Zhang**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.30089) · [pdf](https://arxiv.org/pdf/2612.30089)  ·  relevance 24
-<br>matched: `longitudinal`, `llm`, `agent`
-
-> For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cross-time representation. We…
-
-### 7. [PathDense: Dense Morphological Representation Learning for Histopathology Foundation Models](https://arxiv.org/abs/2612.30310)
-**Yiyan Luo, Minxi Ouyang, Taojie Zhu, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.30310) · [pdf](https://arxiv.org/pdf/2612.30310)  ·  relevance 23
-<br>matched: `representation learning`, `foundation model`, `segmentation`
-
-> Pathology foundation models have achieved strong trans ferability in computational pathology, especially for ROI and WSI-level semantic tasks. However, dense histopathol ogy tasks require more than global semantic abstraction: they depend on fine-grained morphological features that pre serve local structures, tissue boundaries, and spatial orga nization. We identify this mismatch as the dense morphol ogy gap, where strong global representations do not neces sarily lead to…
-
-### 8. [SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation](https://arxiv.org/abs/2612.30909)
-**Yuxiang Li, Yixin Song, Dazhong Shen, et al.**  ·  `cs.IR`  ·  [abs](https://arxiv.org/abs/2612.30909) · [pdf](https://arxiv.org/pdf/2612.30909)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `explainab`
-
-> Large language models (LLMs) provide a promising foundation for jointly performing recommendation and generating personalized explanations. However, fluent explanations do not necessarily reflect the preference evidence most relevant to a specific user--item interaction. Existing methods often aggregate multiple preference cues or select them based primarily on semantic relevance, without explicitly assessing how individual cues support the corresponding recommendation. To…
-
-### 9. [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](https://arxiv.org/abs/2612.31030)
-**Patrik P. S\"uli, Gerg\H{o} Szab\'o, Gy\"orgy Eigner, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.31030) · [pdf](https://arxiv.org/pdf/2612.31030)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `agent`, `interpretab`
-
-> Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration, a low error alone can favour an equation that fits for the wrong reason, and a formula is not interpretable on its own. Syxplain is an open-source web application that finds candidate equations and…
-
-### 10. [Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning](https://arxiv.org/abs/2612.30720)
-**Hong kyu Lee, Ruixuan Liu, Li Xiong**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.30720) · [pdf](https://arxiv.org/pdf/2612.30720)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `multimodal`
-
-> Machine unlearning aims to eliminate the influence of designated training data from a model to preserve user privacy or remove unsafe content. For multi-modal large language models (MLLMs), this requires removing cross-modal and uni-modal knowledge; however, most existing MLLM unlearning frameworks only address the cross-modal case. Furthermore, these methods rely on external resources such as retain sets, auxiliary models, or human annotations to guide the unlearning…
-
-### 11. [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](https://arxiv.org/abs/2612.30433)
-**Zha Zhongyi, Jiawen Wei, Guangrui Ma, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.30433) · [pdf](https://arxiv.org/pdf/2612.30433)  ·  relevance 20
-<br>matched: `generative model`, `large language model`, `llm`
-
-> Integrating continuous time series with a discrete language-model vocabulary requires a representation that supports both numerical patterns and textual context. We propose VQ-LLMTS, which learns hierarchical temporal codes through residual vector quantization and adds them to an LLM's input and output vocabulary. A hybrid synthetic generator trains the temporal codebooks, followed by joint next-token alignment on synthetic tasks and real-world univariate series. The…
-
-### 12. [DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents](https://arxiv.org/abs/2612.30014)
-**Wenxin Xu, Chen Jason Zhang, Xiao-Yong Wei, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.30014) · [pdf](https://arxiv.org/pdf/2612.30014)  ·  relevance 18
+### 6. [Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents](https://arxiv.org/abs/2612.31549)
+**Ethan F. Wei, Hyunjae Kim, Qingyu Chen**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.31549) · [pdf](https://arxiv.org/pdf/2612.31549)  ·  relevance 24
 <br>matched: `large language model`, `llm`, `agent`
 
-> The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-sided. Co-optimization is difficult because the policy and harness control separate strategies, yet each update changes the problem faced by the other. In this paper, we cast their interaction as a…
+> Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential, there are several key limitations regarding their accuracy in screening papers and extracting key pieces of data from the full texts of papers. We use two base models (Qwen3-8B and GPT-5) and two agentic systems (one utilizing multi-agent debate to screen papers for relevance, and…
+
+### 7. [Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering](https://arxiv.org/abs/2612.31875)
+**Asal Roudbari, Pascal Van Hentenryck, Reza Zandehshahvar**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.31875) · [pdf](https://arxiv.org/pdf/2612.31875)  ·  relevance 23
+<br>matched: `alzheimer`, `neuroimaging`, `longitudinal`, `interpretab`
+
+> Longitudinal clinical cohorts contain heterogeneous progression patterns that are obscured by coarse diagnostic labels. Discovering these latent progression phenotypes requires models that distinguish patients not only by their outcomes, but also by how their clinical trajectories evolve. This paper proposes TRACE, an interpretable temporal phenotyping method that enables the learning of outcome-informed progression phenotypes from longitudinal trajectories. TRACE combines a…
+
+### 8. [MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement](https://arxiv.org/abs/2612.32751)
+**Wanhao Liu, Jue Wang, Weida Wang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.32751) · [pdf](https://arxiv.org/pdf/2612.32751)  ·  relevance 23
+<br>matched: `large language model`, `llm`, `agent`, `multimodal`
+
+> Reading quantitative values from scientific figures is fundamental to experimental analysis in the natural sciences and a key capability when applying multimodal large language models (MLLMs) to research. While human researchers adapt how they read a figure to its experimental conditions, current models often falter on real figures, and existing benchmarks mostly judge only whether the final answer is right or wrong, obscuring where a measurement breaks down. To fill this…
+
+### 9. [Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering](https://arxiv.org/abs/2612.33823)
+**Qianli Chen**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.33823) · [pdf](https://arxiv.org/pdf/2612.33823)  ·  relevance 23
+<br>matched: `transformer`, `large language model`, `llm`, `agent`, `multimodal`
+
+> Traditional text-to-video (T2V) pipelines use Multimodal Large Language Models (MLLMs) merely as external prompt expanders, distilling rich reasoning into flat 1D text strings that are re-encoded by text encoders before entering Video Diffusion Transformers (DiTs). This paper introduces the Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS), a novel paradigm where the MLLM acts as the central cognitive core and agent controller, while the DiT serves…
+
+### 10. [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730)
+**Xiang Chen, Zhiwen Tang, Jiahui Wang, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.34730) · [pdf](https://arxiv.org/pdf/2612.34730)  ·  relevance 22
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `foundation model`
+
+> Multi-domain graph pre-training is essential for developing graph foundation models (GFMs) capable of cross-domain generalization. Previous works primarily focus on designing adaptation strategies to mitigate distribution shifts across graph domains, but overlook the sensitivity of feature transformation layers in the shared graph neural network (GNN) encoder to inconsistent coordinate semantics, as well as the generalization potential of graph propagation. To investigate…
+
+### 11. [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](https://arxiv.org/abs/2612.35501)
+**Homaira Huda Shomee, Dong Cao, Sourav Medya**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.35501) · [pdf](https://arxiv.org/pdf/2612.35501)  ·  relevance 22
+<br>matched: `gnn`, `transformer`, `large language model`, `llm`, `interpretab`, `explainab`
+
+> Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent…
+
+### 12. [Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection](https://arxiv.org/abs/2612.33297)
+**Junhao Xu, Yanan Zhang, Zhi Cai, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.33297) · [pdf](https://arxiv.org/pdf/2612.33297)  ·  relevance 22
+<br>matched: `representation learning`, `self-supervised`, `agent`
+
+> Multi-agent collaborative perception significantly enhances autonomous driving safety, yet its deployment is hindered by the exorbitant cost of annotating synchronized multi-agent 3D data in the real world. Existing label-efficient approaches typically directly adapt single-agent techniques, failing to fully exploit the inherent synergy across agents. To bridge this gap, we propose BSAT, a novel self-supervised collaborative 3D detection framework that sufficiently activates…
 
 
-<sub>Generated 2026-12-21 21:40 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-22 19:54 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-22](digests/2026-12-22.md) — 12 papers
 - [2026-12-21](digests/2026-12-21.md) — 12 papers
 - [2026-12-20](digests/2026-12-20.md) — 12 papers
 - [2026-12-19](digests/2026-12-19.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-23](digests/2026-10-23.md) — 12 papers
 - [2026-10-22](digests/2026-10-22.md) — 12 papers
 - [2026-10-21](digests/2026-10-21.md) — 12 papers
-- [2026-10-20](digests/2026-10-20.md) — 12 papers
 
-_…and 111 earlier digests in [`digests/`](digests/)._
+_…and 112 earlier digests in [`digests/`](digests/)._
 
 ---
 
