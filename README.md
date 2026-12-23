@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-22** · browse the full archive below.
+**Latest digest: 2026-12-23** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-22
+# arXiv AI/ML digest — 2026-12-23
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures](https://arxiv.org/abs/2612.31555)
-**Ruiheng Yu, Martin Katzman, Alexandria Greifenberger, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.31555) · [pdf](https://arxiv.org/pdf/2612.31555)  ·  relevance 63
-<br>matched: `neuroimaging`, `fmri`, `graph neural network`, `graph neural`, `gnn`, `interpretab`
+### 1. [On the Robustness of Geometric Graph Neural Networks to Manifold Perturbations](https://arxiv.org/abs/2612.35909)
+**Caio F. Deberaldini Netto, Joshua Brown, Luana Ruiz**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.35909) · [pdf](https://arxiv.org/pdf/2612.35909)  ·  relevance 31
+<br>matched: `graph neural network`, `graph neural`, `gnn`
 
-> Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on self-report questionnaires and do not integrate neuroimaging with clinical phenotypes. We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep quality, anxiety, age) for depression screening. Using the Cam-CAN…
+> When graph neural networks (GNNs) are trained on graphs built from embeddings of manifold-valued data, the graph operator is tied to the data itself, so that perturbing a handful of embeddings can reshape every edge of the underlying kernel. Whether this fragility propagates to the output of the trained GNN is the question we address in this paper. Starting from a perturbation model at the level of the embeddings, we derive deterministic, expected, and high-probability…
 
-### 2. [Alzheimer's Disease Detection from Resting-State fMRI via Individualized Geometric Source Separation and Quantum Spatiotemporal Learning](https://arxiv.org/abs/2612.33872)
-**Chia-Hsiang Lin, Shih-Min Hsu, Ya-Ning Chang, et al.**  ·  `eess.IV`  ·  [abs](https://arxiv.org/abs/2612.33872) · [pdf](https://arxiv.org/pdf/2612.33872)  ·  relevance 36
-<br>matched: `alzheimer`, `neuroimaging`, `fmri`, `medical imaging`
+### 2. [Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction](https://arxiv.org/abs/2612.35532)
+**Thrisha Rajkumar, James Pope, Natalie Blencowe, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.35532) · [pdf](https://arxiv.org/pdf/2612.35532)  ·  relevance 27
+<br>matched: `representation learning`, `self-supervised`, `transformer`, `interpretab`
 
-> Timely detection of Alzheimer's disease (AD) can support earlier treatment evaluation. Resting-state functional magnetic resonance imaging (rs-fMRI) reveals how activity in distant brain regions fluctuates together, a pattern that can change in AD. To model these interactions for AD detection, we propose GeoQuanAD, which complements local convolutional feature extraction by coupling encoded spatiotemporal features through quantum entanglement. We term this approach…
+> Representation learning can compress complex clinical records into a single patient embedding for downstream tasks such as mortality prediction. The problem is that the learned features have no obvious clinical meaning, making it difficult for clinicians to tell why a model predicts high or low risk for an individual patient. We extend this approach by organising pre-operative data into eight organ systems and using a shared transformer to learn a separate embedding for each…
 
-### 3. [RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities](https://arxiv.org/abs/2612.32389)
-**Anant Mehta, Vicente Balmaseda, Xiyuan Wei, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.32389) · [pdf](https://arxiv.org/pdf/2612.32389)  ·  relevance 33
-<br>matched: `self-supervised`, `foundation model`, `medical imaging`
+### 3. [Graph Neural Networks for Capturing System Structure in Surrogate Simulation Models](https://arxiv.org/abs/2612.36302)
+**Wang Cen, Peter J. Haas**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.36302) · [pdf](https://arxiv.org/pdf/2612.36302)  ·  relevance 27
+<br>matched: `graph neural network`, `graph neural`
 
-> We introduce RADEO, a unified self-supervised foundation model designed to learn generalizable representations across diverse medical imaging modalities. RADEO is pretrained on a curated dataset of about 60 million 2D medical images spanning 14 imaging categories organized into 10 broad imaging families, without using any form of external supervision. To advance toward general-purpose medical imaging intelligence, we develop a unified architecture with two key components:…
+> For large, complex simulation models, metamodeling enables rapid operational prediction and simulation-based optimization over many alternative designs. Existing metamodeling methods, including stochastic kriging and standard neural networks, are limited to fixed-length numerical input vectors and scalar outputs, and cannot handle settings where a simulation model's structure (e.g., a queueing network topology or stochastic activity network layout) varies across designs. We…
 
-### 4. [A generalisable foundation model of human electrophysiology with a shared cortical representation](https://arxiv.org/abs/2612.34320)
-**Qinfan Xiao, Zheqi Yuan, Jimin Zhuang, et al.**  ·  `q-bio.NC`  ·  [abs](https://arxiv.org/abs/2612.34320) · [pdf](https://arxiv.org/pdf/2612.34320)  ·  relevance 29
-<br>matched: `cortical`, `representation learning`, `self-supervised`, `foundation model`
+### 4. [Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets](https://arxiv.org/abs/2612.36356)
+**Bangwei Guo, Guoning Zhang, Yang Zhou, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.36356) · [pdf](https://arxiv.org/pdf/2612.36356)  ·  relevance 23
+<br>matched: `large language model`, `llm`, `medical imaging`, `segmentation`, `multimodal`
 
-> Electroencephalography (EEG), magnetoencephalography (MEG) and intracranial electroencephalography (iEEG) provide different projections of the same underlying cortical activity. Limited data and scarce annotations constrain modelling within any single recording system, while aligning recordings across systems traditionally requires biophysical source models built from costly individual anatomy. These obstacles hinder generalisable representation learning across diverse…
+> Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental question: Do we still need task-specific models in medical imaging? To investigate this question, we conduct a large-scale, multi-dataset empirical study across 19 public datasets and a private clinical cohort, comparing GPT-6.3 Astra with 41…
 
-### 5. [MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models](https://arxiv.org/abs/2612.33049)
-**Zhancheng Guo (Central Conservatory of Music, Tsinghua University), Congren Dai (Central Conservatory of Music, et al.**  ·  `cs.SD`  ·  [abs](https://arxiv.org/abs/2612.33049) · [pdf](https://arxiv.org/pdf/2612.33049)  ·  relevance 25
-<br>matched: `representation learning`, `large language model`, `llm`, `multimodal`
+### 5. [MicroAgent: Agentic Learning for Microstructure Quantification from Diffusion MRI](https://arxiv.org/abs/2612.36086)
+**Jialan Zheng, Zihan Li, Xun Yuan, et al.**  ·  `physics.med-ph`  ·  [abs](https://arxiv.org/abs/2612.36086) · [pdf](https://arxiv.org/pdf/2612.36086)  ·  relevance 22
+<br>matched: `diffusion mri`, `self-supervised`, `diffusion model`, `agent`
 
-> Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory. Existing methods make substantial progress in short-clip alignment, but preserving full-song detail, understanding complex queries and constructing high-quality supervision remain key challenges. We present MUUNE (MUsic UNderstanding Embedding), which…
+> Self-supervised learning can improve microstructure quantification from sparsely sampled diffusion MRI (dMRI), but its performance depends on data-specific choices of input representation, network architecture, and training strategy. We present MicroAgent, a physics-informed agentic framework that learns to design self-supervised quantification algorithms conditioned on data characteristics and the target diffusion model. Using in-context reinforcement learning (ICRL),…
 
-### 6. [Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents](https://arxiv.org/abs/2612.31549)
-**Ethan F. Wei, Hyunjae Kim, Qingyu Chen**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.31549) · [pdf](https://arxiv.org/pdf/2612.31549)  ·  relevance 24
-<br>matched: `large language model`, `llm`, `agent`
+### 6. [Scaling Graph Neural Bandits to Million-Molecule Virtual Screening](https://arxiv.org/abs/2612.37496)
+**Zakaria Shams Siam, Yongchan Hong, Vsevolod Katritch, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.37496) · [pdf](https://arxiv.org/pdf/2612.37496)  ·  relevance 21
+<br>matched: `graph neural network`, `graph neural`, `gnn`
 
-> Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential, there are several key limitations regarding their accuracy in screening papers and extracting key pieces of data from the full texts of papers. We use two base models (Qwen3-8B and GPT-5) and two agentic systems (one utilizing multi-agent debate to screen papers for relevance, and…
+> Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. However, scaling graph-bandit methods to millions of molecules remains computationally challenging. Graph neural network phased elimination (GNN-PE) is theoretically grounded but repeatedly retrains its model and rescans the entire candidate pool for uncertainty-based exploration and confidence-based elimination. We introduce ScaleGNN-PE, which makes…
 
-### 7. [Interpretable Phenotype Discovery Using Temporal Risk-Aware Clustering](https://arxiv.org/abs/2612.31875)
-**Asal Roudbari, Pascal Van Hentenryck, Reza Zandehshahvar**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.31875) · [pdf](https://arxiv.org/pdf/2612.31875)  ·  relevance 23
-<br>matched: `alzheimer`, `neuroimaging`, `longitudinal`, `interpretab`
-
-> Longitudinal clinical cohorts contain heterogeneous progression patterns that are obscured by coarse diagnostic labels. Discovering these latent progression phenotypes requires models that distinguish patients not only by their outcomes, but also by how their clinical trajectories evolve. This paper proposes TRACE, an interpretable temporal phenotyping method that enables the learning of outcome-informed progression phenotypes from longitudinal trajectories. TRACE combines a…
-
-### 8. [MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement](https://arxiv.org/abs/2612.32751)
-**Wanhao Liu, Jue Wang, Weida Wang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.32751) · [pdf](https://arxiv.org/pdf/2612.32751)  ·  relevance 23
+### 7. [Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs](https://arxiv.org/abs/2612.36849)
+**Mingxuan Liu, Pengfei Cao, Zhuoran Jin, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.36849) · [pdf](https://arxiv.org/pdf/2612.36849)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `agent`, `multimodal`
 
-> Reading quantitative values from scientific figures is fundamental to experimental analysis in the natural sciences and a key capability when applying multimodal large language models (MLLMs) to research. While human researchers adapt how they read a figure to its experimental conditions, current models often falter on real figures, and existing benchmarks mostly judge only whether the final answer is right or wrong, obscuring where a measurement breaks down. To fill this…
+> Deployed large language models (LLMs) and vision-language models (VLMs) require continual and controllable knowledge updates to incorporate new information, correct outdated associations, and reduce the influence of sensitive data. Yet existing toolkits primarily address individual operations, requiring repeated adaptation across tasks, models, and datasets. We present Know-Surgery, an agent-ready workbench that unifies knowledge injection, editing, and unlearning,…
 
-### 9. [Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering](https://arxiv.org/abs/2612.33823)
-**Qianli Chen**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.33823) · [pdf](https://arxiv.org/pdf/2612.33823)  ·  relevance 23
-<br>matched: `transformer`, `large language model`, `llm`, `agent`, `multimodal`
+### 8. [Machine Unlearning via Decomposable LoRA Adaptation for Brain MRI Segmentation](https://arxiv.org/abs/2612.36013)
+**Adhitya Kamakshidasan, Tyler Richards, Tolga Tasdizen**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.36013) · [pdf](https://arxiv.org/pdf/2612.36013)  ·  relevance 21
+<br>matched: `brain mri`, `segmentation`
 
-> Traditional text-to-video (T2V) pipelines use Multimodal Large Language Models (MLLMs) merely as external prompt expanders, distilling rich reasoning into flat 1D text strings that are re-encoded by text encoders before entering Video Diffusion Transformers (DiTs). This paper introduces the Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS), a novel paradigm where the MLLM acts as the central cognitive core and agent controller, while the DiT serves…
+> A patient may initially share data for medical AI research but may later withdraw consent. By then, the data may have already shaped an AI model that took substantial time and computing resources to train. We investigate how to remove the contributions of such patients without retraining the model or losing what the model has learned from other patients, in the context of whole-tumor glioma segmentation on brain MRI. Building on low-rank adaptation (LoRA), we train a…
 
-### 10. [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730)
-**Xiang Chen, Zhiwen Tang, Jiahui Wang, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.34730) · [pdf](https://arxiv.org/pdf/2612.34730)  ·  relevance 22
-<br>matched: `graph neural network`, `graph neural`, `gnn`, `foundation model`
+### 9. [Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation](https://arxiv.org/abs/2612.37236)
+**Jiyuan Xu, Jiahao Nie, Shuai Chen, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.37236) · [pdf](https://arxiv.org/pdf/2612.37236)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `segmentation`, `multimodal`
 
-> Multi-domain graph pre-training is essential for developing graph foundation models (GFMs) capable of cross-domain generalization. Previous works primarily focus on designing adaptation strategies to mitigate distribution shifts across graph domains, but overlook the sensitivity of feature transformation layers in the shared graph neural network (GNN) encoder to inconsistent coordinate semantics, as well as the generalization potential of graph propagation. To investigate…
+> Referring video object segmentation requires identifying a language-specified target and preserving its identity throughout a video. However, mean segmentation accuracy alone provides limited insight into system reliability and the sources of failure. In this work, we investigate target preservation in a multimodal large language model-based pipeline by tracing frame-level proposals, reference masks, and propagated predictions. We find that reference errors often originate…
 
-### 11. [Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](https://arxiv.org/abs/2612.35501)
-**Homaira Huda Shomee, Dong Cao, Sourav Medya**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.35501) · [pdf](https://arxiv.org/pdf/2612.35501)  ·  relevance 22
-<br>matched: `gnn`, `transformer`, `large language model`, `llm`, `interpretab`, `explainab`
+### 10. [Geometric Deep Learning for Molecular Modelling and Design](https://arxiv.org/abs/2612.35952)
+**Chaitanya K. Joshi**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.35952) · [pdf](https://arxiv.org/pdf/2612.35952)  ·  relevance 20
+<br>matched: `graph neural network`, `graph neural`, `representation learning`, `generative model`, `transformer`, `large language model`
 
-> Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent…
+> Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by…
 
-### 12. [Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection](https://arxiv.org/abs/2612.33297)
-**Junhao Xu, Yanan Zhang, Zhi Cai, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.33297) · [pdf](https://arxiv.org/pdf/2612.33297)  ·  relevance 22
-<br>matched: `representation learning`, `self-supervised`, `agent`
+### 11. [Are You an Agent? MAC-Layer Detection of LLM-Agent Traffic with O-RAN dApps](https://arxiv.org/abs/2612.36490)
+**Valerio Triolo, Emilio Paolini, Luca Valcarenghi**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.36490) · [pdf](https://arxiv.org/pdf/2612.36490)  ·  relevance 20
+<br>matched: `transformer`, `large language model`, `llm`, `agent`
 
-> Multi-agent collaborative perception significantly enhances autonomous driving safety, yet its deployment is hindered by the exorbitant cost of annotating synchronized multi-agent 3D data in the real world. Existing label-efficient approaches typically directly adapt single-agent techniques, failing to fully exploit the inherent synergy across agents. To bridge this gap, we propose BSAT, a novel self-supervised collaborative 3D detection framework that sufficiently activates…
+> Large Language Model (LLM) agents are a new kind of traffic source: they autonomously chain model calls and tool invocations, with no human in the loop between steps. A Radio Access Network (RAN) that recognizes this traffic could handle it with specific policies (e.g., dedicated scheduling or slicing). However, packet encryption, such as Encrypted Client Hello and DNS over HTTPS, prevents the gNB from using payload or server names for traffic classification. Nevertheless,…
+
+### 12. [LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models](https://arxiv.org/abs/2612.37295)
+**Filippo Cantucci, Rino Falcone**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.37295) · [pdf](https://arxiv.org/pdf/2612.37295)  ·  relevance 20
+<br>matched: `large language model`, `llm`, `agent`
+
+> LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee. We present two studies examining whether LLMs rely on these components when…
 
 
-<sub>Generated 2026-12-22 19:54 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-23 19:35 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-23](digests/2026-12-23.md) — 12 papers
 - [2026-12-22](digests/2026-12-22.md) — 12 papers
 - [2026-12-21](digests/2026-12-21.md) — 12 papers
 - [2026-12-20](digests/2026-12-20.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-24](digests/2026-10-24.md) — 12 papers
 - [2026-10-23](digests/2026-10-23.md) — 12 papers
 - [2026-10-22](digests/2026-10-22.md) — 12 papers
-- [2026-10-21](digests/2026-10-21.md) — 12 papers
 
-_…and 112 earlier digests in [`digests/`](digests/)._
+_…and 113 earlier digests in [`digests/`](digests/)._
 
 ---
 
