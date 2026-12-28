@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-27** · browse the full archive below.
+**Latest digest: 2026-12-28** · browse the full archive below.
 
 ## How it works
 
@@ -29,7 +29,7 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-27
+# arXiv AI/ML digest — 2026-12-28
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
@@ -106,12 +106,13 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 > Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on the risk of missing…
 
 
-<sub>Generated 2026-12-27 18:28 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-28 23:22 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-28](digests/2026-12-28.md) — 12 papers
 - [2026-12-27](digests/2026-12-27.md) — 12 papers
 - [2026-12-26](digests/2026-12-26.md) — 12 papers
 - [2026-12-25](digests/2026-12-25.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-29](digests/2026-10-29.md) — 12 papers
 - [2026-10-28](digests/2026-10-28.md) — 12 papers
 - [2026-10-27](digests/2026-10-27.md) — 12 papers
-- [2026-10-26](digests/2026-10-26.md) — 12 papers
 
-_…and 117 earlier digests in [`digests/`](digests/)._
+_…and 118 earlier digests in [`digests/`](digests/)._
 
 ---
 
