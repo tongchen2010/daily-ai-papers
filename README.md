@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-28** · browse the full archive below.
+**Latest digest: 2026-12-29** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-28
+# arXiv AI/ML digest — 2026-12-29
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](https://arxiv.org/abs/2612.41344v1)
-**Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.41344v1) · [pdf](https://arxiv.org/pdf/2612.41344v1)  ·  relevance 30
-<br>matched: `alzheimer`, `dementia`, `large language model`, `llm`, `retrieval-augmented`
+### 1. [Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder](https://arxiv.org/abs/2612.44934)
+**Giuseppe Antonio Motisi, Gianmarco Tiddia, Francesca Lizzi, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.44934) · [pdf](https://arxiv.org/pdf/2612.44934)  ·  relevance 36
+<br>matched: `neuroimaging`, `graph neural network`, `graph neural`, `gnn`, `transformer`, `interpretab`
 
-> Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally…
+> Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and functional connectivity. Magnetic Resonance Imaging (MRI) is well suited to identifying candidate biomarkers of ASD, because its multiparametric nature allows both aspects to be studied.…
 
-### 2. [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](https://arxiv.org/abs/2612.41432v1)
-**Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.41432v1) · [pdf](https://arxiv.org/pdf/2612.41432v1)  ·  relevance 21
-<br>matched: `transformer`, `large language model`, `llm`, `interpretab`
+### 2. [Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence](https://arxiv.org/abs/2612.43718)
+**Kemar Earl Green**  ·  `q-bio.QM`  ·  [abs](https://arxiv.org/abs/2612.43718) · [pdf](https://arxiv.org/pdf/2612.43718)  ·  relevance 36
+<br>matched: `graph neural network`, `graph neural`, `foundation model`
 
-> Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a…
+> Background: Observational studies and pharmacovigilance reports link glucagon-like peptide-1 receptor agonists (GLP-1RAs), particularly semaglutide, to nonarteritic anterior ischemic optic neuropathy (NAION), but no tool stratifies individual risk. Whether machine learning (ML) on published evidence, with or without synthetic digital twins, can do so is unknown. Methods: We extracted data from 73 of 169 PubMed publications and reconstructed count-weighted patient-level data…
 
-### 3. [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332v1)
-**Yuchi Wang, Xinyu Fang, Rongyao Fang, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.41332v1) · [pdf](https://arxiv.org/pdf/2612.41332v1)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `agent`, `multimodal`
+### 3. [Atlas-Guided Anatomical Knowledge Integration for Representation Enhancement in Brain MRI Foundation Models](https://arxiv.org/abs/2612.43938)
+**Qingxin Zhang, Yanteng Zhang, Yuxiang Wei, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.43938) · [pdf](https://arxiv.org/pdf/2612.43938)  ·  relevance 33
+<br>matched: `neuroimaging`, `brain mri`, `representation learning`, `foundation model`
 
-> Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation.…
+> Brain foundation models provide a powerful starting point for transferring knowledge across neuroimaging tasks, yet learning from visual information alone may limit their ability to capture the rich semantic information underlying brain structure. In particular, representing brain MRI (magnetic resonance imaging) through generic image tokens overlooks the potential of anatomical structure as an organizing principle for representation learning. We introduce AnatoQ, an…
 
-### 4. [Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It](https://arxiv.org/abs/2612.41276v1)
-**Aymen Fakhreddine**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.41276v1) · [pdf](https://arxiv.org/pdf/2612.41276v1)  ·  relevance 18
-<br>matched: `large language model`, `llm`, `agent`
+### 4. [Efficient Histopathology Representation Learning for Spatial Gene Expression Prediction](https://arxiv.org/abs/2612.43776)
+**Srihith Chennareddy, Alisa Yurovsky**  ·  `q-bio.QM`  ·  [abs](https://arxiv.org/abs/2612.43776) · [pdf](https://arxiv.org/pdf/2612.43776)  ·  relevance 28
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `representation learning`, `foundation model`
 
-> We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall…
+> Spatial Transcriptomics (ST) enables spatially resolved molecular characterization of tissue but remain resource intensive compared to Hematoxylin and Eosin (H&E)-stained histology. Predicting spatial gene expression directly from Whole Slide Images (WSIs) offers a scalable alternative to molecular assays. However, existing models are computationally expensive and lack spatial context within the tumor microenvironment (TME). We propose ePathST, a lightweight model for…
 
-### 5. [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456v1)
-**Yiran Guan, Cheng Wang, Yuhan Liu, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.41456v1) · [pdf](https://arxiv.org/pdf/2612.41456v1)  ·  relevance 15
+### 5. [CAVAL: Calibrated Runtime Action Verification for LLM Agents without a Trusted Runtime Reference](https://arxiv.org/abs/2612.41579)
+**Nahom Birhan, Mahmoud Nazzal, Daniel Takabi**  ·  `cs.CR`  ·  [abs](https://arxiv.org/abs/2612.41579) · [pdf](https://arxiv.org/pdf/2612.41579)  ·  relevance 27
+<br>matched: `graph neural network`, `graph neural`, `large language model`, `llm`, `agent`
+
+> Large language models (LLMs) are increasingly used as agents that complete tasks by interacting with external tools, applications, and resources. These interactions can expose agents to malicious instructions that steer their actions toward an adversary's objective. Some existing defenses derive a reference for acceptable behavior from the user task. That reference can reflect the adversary's objective when the task itself is malicious. Others use an instruction-following…
+
+### 6. [PV-JEPA: Multimodal Predictive Representation Learning for Probabilistic Ultra-Short-Term Photovoltaic Power Forecasting](https://arxiv.org/abs/2612.41937)
+**Liang Pan, Xixi Sun, Yuyu Yin**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.41937) · [pdf](https://arxiv.org/pdf/2612.41937)  ·  relevance 25
+<br>matched: `representation learning`, `self-supervised`, `multimodal`
+
+> Rapid fluctuations in photovoltaic (PV) power complicate grid dispatch, making accurate ultra-short-term forecasts important for safe grid operation. Generative forecasting methods model cloud evolution by synthesizing future sky images, but pixel-level reconstruction adds computational cost. We propose PV-JEPA, a multimodal joint-embedding predictive architecture for PV power forecasting. During self-supervised pretraining, the Cross-modal Masking Mixture (CoMIX) creates…
+
+### 7. [A Physiology-Aware Hierarchical Foundation Model for Long-Context Waveform Representation Learning](https://arxiv.org/abs/2612.43871)
+**Minxiao Wang, Xiaoda Wang, Zhaoliang Chen, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.43871) · [pdf](https://arxiv.org/pdf/2612.43871)  ·  relevance 25
+<br>matched: `representation learning`, `self-supervised`, `foundation model`
+
+> Photoplethysmography (PPG) contains information at multiple timescales, from morphology within a cardiac cycle to changes across beats, minutes, and hours. Most existing PPG foundation models, however, divide signals into fixed-length patches and encode short windows of seconds to minutes independently. Consequently, their representation units may cut across meaningful cardiac structures, and their encoders cannot carry information from one window to the next. We introduce…
+
+### 8. [Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning](https://arxiv.org/abs/2612.42039)
+**Xinzhe Peng, Jielin Li, Kun Feng, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.42039) · [pdf](https://arxiv.org/pdf/2612.42039)  ·  relevance 23
+<br>matched: `large language model`, `llm`, `agent`, `interpretab`
+
+> Learning reliable predictive models from limited tabular data remains challenging, particularly in biomedicine. Whereas conventional algorithms rely primarily on empirical observations, large language models (LLMs) possess extensive pretrained domain knowledge. Here we present MetaFit, an agentic learning framework that integrates pretrained knowledge with empirical evidence to construct and optimize decision trees. MetaFit elicits domain knowledge from task metadata and…
+
+### 9. [Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection](https://arxiv.org/abs/2612.43697)
+**Chunjing Xiao, Yunshu Zhang, Haoyuan Wang, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.43697) · [pdf](https://arxiv.org/pdf/2612.43697)  ·  relevance 21
+<br>matched: `graph neural network`, `graph neural`, `gnn`
+
+> Dynamic graph anomaly detection is crucial for identifying abnormal interactions in a wide range of real-world systems, such as social media, e-commerce, and cybersecurity. Existing methods commonly encode graph snapshots independently and subsequently aggregate their temporal representations, limiting their ability to preserve temporally relevant long-range evidence while explicitly capturing fine-grained structural evolution across snapshots. Moreover, directly extending…
+
+### 10. [HyperPrune: Hyperbolic Visual Token Pruning for Efficient Multimodal LLMs](https://arxiv.org/abs/2612.42791)
+**Arnau Barrera-Roy, \`Alex Pujol Vidal, Micha{\l} Choi\'nski, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.42791) · [pdf](https://arxiv.org/pdf/2612.42791)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `multimodal`
 
-> Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the…
+> In Multimodal Large Language Models (MLLMs), visual tokens multiply with image resolution and video length and can make up 95% of the input token sequence, dominating the prefill latency and the KV cache. While Visual Token Compression can cheaply reduce this overhead, current methods degrade sharply at extreme budgets, where only a small percentage of the token sequence is retained. We find that, at these extreme budgets, the tokens worth keeping are determined by two…
 
-### 6. [Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](https://arxiv.org/abs/2612.41397v1)
-**Muchan Deng, Xiaoyu Zhang, Shuai Wang, et al.**  ·  `cs.CR`  ·  [abs](https://arxiv.org/abs/2612.41397v1) · [pdf](https://arxiv.org/pdf/2612.41397v1)  ·  relevance 15
-<br>matched: `llm`, `agent`
-
-> A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security…
-
-### 7. [Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs](https://arxiv.org/abs/2612.41272v1)
-**Guilong Li, Qionghua Liao, Junlin He, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.41272v1) · [pdf](https://arxiv.org/pdf/2612.41272v1)  ·  relevance 15
-<br>matched: `large language model`, `llm`, `interpretab`
-
-> Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language…
-
-### 8. [MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms](https://arxiv.org/abs/2612.41219v1)
-**Xuewei Chen, Gou Tan, Pengfei Chen**  ·  `cs.SE`  ·  [abs](https://arxiv.org/abs/2612.41219v1) · [pdf](https://arxiv.org/pdf/2612.41219v1)  ·  relevance 15
+### 11. [Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs](https://arxiv.org/abs/2612.42926)
+**Junyi Liu, Stanley Kok**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.42926) · [pdf](https://arxiv.org/pdf/2612.42926)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `multimodal`
 
-> Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault diagnosis. However, metrics collected within a monitoring window can provide limited information for distinguishing fault types. Existing studies mainly examine the effect of removing metrics and provide limited evidence about fault diagnosis under this condition. We define such cases as metrics-insufficient faults (MIFs) and construct…
+> Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and then develop a…
 
-### 9. [SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction](https://arxiv.org/abs/2612.41157v1)
-**Mohammed Amine El Mrabet, Morad Badrani, Hicham El Mrabet, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.41157v1) · [pdf](https://arxiv.org/pdf/2612.41157v1)  ·  relevance 15
-<br>matched: `transformer`, `interpretab`
-
-> Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the data but are not trained end-to-end for the purpose of prediction. We present the SOM-Attention Transformer (SAT) which incorporates a…
-
-### 10. [FactorLLM1.0 Technical Report](https://arxiv.org/abs/2612.41077v1)
-**Yuehan Jin, Ziyang Xu, Kaiqi Zhong, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.41077v1) · [pdf](https://arxiv.org/pdf/2612.41077v1)  ·  relevance 15
-<br>matched: `large language model`, `llm`, `explainab`
-
-> We introduce FactorLLM1.0, an effort to build a high-performing large language model for the specialized task of quantitative factor mining. We construct diverse reasoning-oriented training data from three complementary sources: financial research reports, public factor libraries with operator documentation, and backtest-screened distillation from strong language models. We use supervised fine-tuning (SFT) to adapt Qwen3.8-27B. To evaluate both factor-mining knowledge and…
-
-### 11. [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074v1)
-**Bohao Liao, Boyu Deng, Qipeng Song, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.41074v1) · [pdf](https://arxiv.org/pdf/2612.41074v1)  ·  relevance 15
-<br>matched: `agent`, `multimodal`
-
-> Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a…
-
-### 12. [Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding](https://arxiv.org/abs/2612.41065v1)
-**Ao Li, Yongxin Ge, Huijun Liu, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.41065v1) · [pdf](https://arxiv.org/pdf/2612.41065v1)  ·  relevance 15
+### 12. [Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms](https://arxiv.org/abs/2612.41901)
+**Rongpei Hong, Jian Lang, Fan Zhou**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.41901) · [pdf](https://arxiv.org/pdf/2612.41901)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `multimodal`
 
-> Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on the risk of missing…
+> Personalizing general multimodal large language models (MLLMs) into assistants that are familiar with an individual's concepts, preferences, interaction histories, and experiences has emerged as a growing research frontier. However, existing analyses provide partial guidance: the only review on multimodal personalization examines the utilization of user information in individual downstream tasks without investigating assistant-level personalization, text-only reviews…
 
 
-<sub>Generated 2026-12-28 23:22 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-29 20:47 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-29](digests/2026-12-29.md) — 12 papers
 - [2026-12-28](digests/2026-12-28.md) — 12 papers
 - [2026-12-27](digests/2026-12-27.md) — 12 papers
 - [2026-12-26](digests/2026-12-26.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-10-30](digests/2026-10-30.md) — 12 papers
 - [2026-10-29](digests/2026-10-29.md) — 12 papers
 - [2026-10-28](digests/2026-10-28.md) — 12 papers
-- [2026-10-27](digests/2026-10-27.md) — 12 papers
 
-_…and 118 earlier digests in [`digests/`](digests/)._
+_…and 119 earlier digests in [`digests/`](digests/)._
 
 ---
 
