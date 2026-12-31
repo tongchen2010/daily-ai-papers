@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2026-12-30** · browse the full archive below.
+**Latest digest: 2026-12-31** · browse the full archive below.
 
 ## How it works
 
@@ -29,89 +29,90 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2026-12-30
+# arXiv AI/ML digest — 2026-12-31
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
-### 1. [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](https://arxiv.org/abs/2612.46670)
-**Jiayuan Zhang, Zhangcheng Wang, Kaiquan Chen, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.46670) · [pdf](https://arxiv.org/pdf/2612.46670)  ·  relevance 43
-<br>matched: `graph neural network`, `graph neural`, `gnn`, `large language model`, `llm`, `agent`
+### 1. [PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis](https://arxiv.org/abs/2612.47923)
+**Xuhui Song, Ziwei Qin, Deqing Huang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.47923) · [pdf](https://arxiv.org/pdf/2612.47923)  ·  relevance 38
+<br>matched: `alzheimer`, `brain network`, `graph neural network`, `graph neural`, `gnn`, `interpretab`
 
-> A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of…
+> Structural magnetic resonance imaging plays a pivotal role in Alzheimer's disease diagnosis, yet its automated analysis faces a critical challenge: the performance of mainstream convolutional neural networks is inherently limited by their inability to explicitly model inter-regional brain interactions, while graph neural networks, despite being able to model such interactions, often introduce significant redundancy that compromises model interpretability. Therefore, we…
 
-### 2. [Global Virtual Node-Enhanced Graph Neural Networks for AC Power Flow Prediction](https://arxiv.org/abs/2612.45963)
-**Jen-Hao Teng, Kuan-Yu Lin**  ·  `eess.SY`  ·  [abs](https://arxiv.org/abs/2612.45963) · [pdf](https://arxiv.org/pdf/2612.45963)  ·  relevance 31
-<br>matched: `graph neural network`, `graph neural`, `gnn`
+### 2. [GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation](https://arxiv.org/abs/2612.47387)
+**Ocheme Anthony Ekle**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.47387) · [pdf](https://arxiv.org/pdf/2612.47387)  ·  relevance 30
+<br>matched: `graph neural network`, `graph neural`, `self-supervised`, `multimodal`
 
-> The inverse AC power flow (PF) Jacobian is generally dense, indicating that power injections can influence voltage states beyond the finite receptive field of local graph neural networks (GNNs). For operating scenarios with identical local inputs but different reference voltages, a conditional lower bound on the mean absolute prediction error is derived. This paper proposes a global virtual node (GVN)-enhanced GNN framework that integrates edge-aware local message passing…
+> Self-supervised embeddings of geographic regions are increasingly used as general-purpose inputs for environmental and health prediction, but it is often unclear how much of their benefit comes from learning. We study this question in a synthetic setting where the data-generating process and the irreducible noise are known. We present GeoModRank, a modality-aware graph neural network trained by masked reconstruction with a Laplacian smoothness term, and evaluate its…
 
-### 3. [ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping](https://arxiv.org/abs/2612.46307)
-**Siddhant Ujjain, Vaibhav Kagathara, Pooja Singh, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.46307) · [pdf](https://arxiv.org/pdf/2612.46307)  ·  relevance 25
-<br>matched: `dementia`, `gnn`, `transformer`
+### 3. [Augmented Graph Neural Networks for chemical classification](https://arxiv.org/abs/2612.47896)
+**Aditya Ganesh Khedekar, Simon Fl\"ugel, Fabian Neuhaus, et al.**  ·  `cs.LG`  ·  [abs](https://arxiv.org/abs/2612.47896) · [pdf](https://arxiv.org/pdf/2612.47896)  ·  relevance 29
+<br>matched: `graph neural network`, `graph neural`, `transformer`
 
-> EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while models may also exploit subject-specific cues. We propose ST-BiT, a Spatio-Temporal Bipartite Transformer that represents…
+> Common approaches to molecule classification are encoder-based transformer models operating on textual representations of chemical structures (e.g., SMILES). These representations inherently lack crucial spatial and topological information required for effective molecule classification. Graph Neural Networks address this shortcoming by directly operating on a graph representation of molecules, but they do not explicitly utilize substructures, such as rings and functional…
 
-### 4. [Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning](https://arxiv.org/abs/2612.46472)
-**Xinyuan Hu, Liang Zhang, Han Zhang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.46472) · [pdf](https://arxiv.org/pdf/2612.46472)  ·  relevance 23
-<br>matched: `alzheimer`, `dementia`, `representation learning`
+### 4. [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513)
+**Young-Seok Kweon, Gi-Hwan Shin**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.47513) · [pdf](https://arxiv.org/pdf/2612.47513)  ·  relevance 27
+<br>matched: `foundation model`, `retrieval-augmented`, `explainab`
 
-> Electroencephalography abnormalities can manifest as transient waveform changes or sustained rhythmic alterations, requiring representations that capture both temporal morphology and spectral structure. Auxiliary reconstruction can help preserve this information, but pointwise errors do not distinguish perturbations according to their effects on temporal and spectral statistics. We propose Bio-MATR, a Bio-rhythmic Masked Attention and Temporal Reconstruction framework that…
+> Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide this context, we propose xSleep-RAG, a retrieval-augmented generation framework that connects disease scores from a pretrained…
 
-### 5. [From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer](https://arxiv.org/abs/2612.45585)
-**Letian Ai, Aravindan Kolandaivelu, Junichi Tokuda, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.45585) · [pdf](https://arxiv.org/pdf/2612.45585)  ·  relevance 22
-<br>matched: `large language model`, `llm`, `agent`, `medical imaging`, `segmentation`
+### 5. [GraphSim: A Library for GNN-based Rigid-Body Physics Prediction](https://arxiv.org/abs/2612.49119)
+**Zongyao Yi, Joachim Hertzberg, Martin Atzmueller**  ·  `cs.RO`  ·  [abs](https://arxiv.org/abs/2612.49119) · [pdf](https://arxiv.org/pdf/2612.49119)  ·  relevance 23
+<br>matched: `graph neural network`, `graph neural`, `gnn`, `agent`
 
-> Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks…
+> Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with…
 
-### 6. [EduGrade-All: Diagnosing Multimodal LLMs at Knowledge-Point Granularity on Authentic K-12 Student Work](https://arxiv.org/abs/2612.46072)
-**Siyu Zhang, Hehao Qin, Rui Su, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.46072) · [pdf](https://arxiv.org/pdf/2612.46072)  ·  relevance 21
+### 6. [InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis](https://arxiv.org/abs/2612.48365)
+**Wenjia Hua, Shiqiang Hong, Jiaping Li, et al.**  ·  `cs.HC`  ·  [abs](https://arxiv.org/abs/2612.48365) · [pdf](https://arxiv.org/pdf/2612.48365)  ·  relevance 23
+<br>matched: `large language model`, `llm`, `agent`, `multimodal`
+
+> Interaction enables analysts to acquire evidence from changing chart states. Evaluating whether multimodal large language models (MLLMs) can do the same requires executable charts, exact reference answers, and control over the initial view and the interaction pathway. We introduce InterChartQA, a benchmark framework for interaction-driven chart analysis that meets these requirements by generating data, executable charts, and grounded questions from a single specification. A…
+
+### 7. [TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations in Clinical Decision Support System](https://arxiv.org/abs/2612.48712)
+**Lorenzo Mannocci, Francesca Naretto, Anna Monreale**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.48712) · [pdf](https://arxiv.org/pdf/2612.48712)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `retrieval-augmented`, `interpretab`, `explainab`
+
+> The ability to explain Artificial Intelligence systems is increasingly important in healthcare, where predictive models support high-stakes decisions but can remain difficult for clinicians to interpret. Traditional explanation methods provide useful insights, but their outputs may still be difficult to understand. Large Language Models can address this limitation by generating natural-language explanations, but introduce risks related to hallucinations and limited…
+
+### 8. [General-purpose LLMs outperform protein foundation models in designing protein circular permutation](https://arxiv.org/abs/2612.48402)
+**Yikun Zhang, Kaiyi Jiang**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.48402) · [pdf](https://arxiv.org/pdf/2612.48402)  ·  relevance 21
+<br>matched: `foundation model`, `large language model`, `llm`
+
+> General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Here, we ask whether general-purpose LLMs can outperform specialized models on a protein design task that remains challenging for existing approaches. We examined a protein circular permutation task, which requires identifying positions at which new termini can be introduced while…
+
+### 9. [Zero- and Multi-Event Temporal Grounding with Multimodal Large Language Model](https://arxiv.org/abs/2612.48006)
+**Minghang Zheng, Jingli Wei, Hong-Yi Yang, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.48006) · [pdf](https://arxiv.org/pdf/2612.48006)  ·  relevance 21
 <br>matched: `large language model`, `llm`, `multimodal`
 
-> Multimodal Large Language Models (MLLMs) have achieved rapid progress across vision-language domains and are increasingly adopted for real-world applications such as automated schoolwork grading. Authentic homework grading demands end-to-end visual perception, answer-region grounding, problem solving, error verification, and -- above all -- mastery of underlying knowledge points. However, MLLMs have not been thoroughly examined on real grading tasks, leaving unclear how…
+> Video Temporal Grounding (VTG) aims to localize video segments matching a text query. Conventional VTG assumes each query corresponds to exactly one segment, which is often violated in real-world scenarios where events may occur zero, once, or multiple times. We formalize Any-Moment Temporal Grounding (AMTG), requiring models to predict an arbitrary number of segments, including none, and construct the AnyMoment dataset with zero-, single-, and multiple-segment queries.…
 
-### 7. [ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection](https://arxiv.org/abs/2612.45647)
-**Mustafa Abdallah**  ·  `cs.CR`  ·  [abs](https://arxiv.org/abs/2612.45647) · [pdf](https://arxiv.org/pdf/2612.45647)  ·  relevance 18
-<br>matched: `large language model`, `llm`
+### 10. [Momentum Visual Margin for Mitigating Hallucinations in Diffusion Multimodal Large Language Models](https://arxiv.org/abs/2612.48331)
+**Yanyu Qian, Yue Tan, Yiming Xu, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.48331) · [pdf](https://arxiv.org/pdf/2612.48331)  ·  relevance 21
+<br>matched: `large language model`, `llm`, `multimodal`
 
-> Network attacks continue to grow in number and complexity, which calls for accurate and adaptable intrusion detection. Large language models (LLMs) can classify network flows from a short prompt and need little or no training data. However, the performance of a single LLM varies strongly with the model, the prompting mode and the chosen examples. In this work, we study whether ensemble learning can overcome this limitation. We therefore develop ENS-LLM-IDS, a framework that…
+> Diffusion multimodal large language models (dMLLMs) offer a promising paradigm for multimodal text generation but remain vulnerable to hallucinations. During denoising, confidence-based position selection may commit visually unsupported predictions, introducing misleading context for subsequent steps. To address this issue, we propose Momentum Visual Margin, a training-free decoding method that guides position selection using relative visual support. Specifically, we define…
 
-### 8. [HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents](https://arxiv.org/abs/2612.45906)
-**Yinbo Yu, Jiehao Zhang, Jing Fang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.45906) · [pdf](https://arxiv.org/pdf/2612.45906)  ·  relevance 18
+### 11. [Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies](https://arxiv.org/abs/2612.47323)
+**Johnny Kozman, Arushi Waddepalli, Roshan Santhosh, et al.**  ·  `cs.MA`  ·  [abs](https://arxiv.org/abs/2612.47323) · [pdf](https://arxiv.org/pdf/2612.47323)  ·  relevance 18
 <br>matched: `large language model`, `llm`, `agent`
 
-> Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures. Authorizing these actions requires tracking prior approvals, protected data accesses, and cumulative resource use. However, the relevant history depends on each policy's logical authorization scope, which may not align with runtime session or principal identities. Binding authorization state to a narrower scope…
+> Prior work shows how large language model agents weigh conflicting reports. Whose claims will they pay to verify, and what do they say when they skip verification? We varied six speaker attributes across 4,992 pairs of simulated towns. In each pair, the same speaker named the correct concert performer in one town and the wrong one in the other. Listeners could spend $5 on a bus trip to read the poster. We logged their choices and scored support for the claim in later calls.…
 
-### 9. [Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents](https://arxiv.org/abs/2612.45911)
-**Yuxuan Zhao, Sijia Chen**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.45911) · [pdf](https://arxiv.org/pdf/2612.45911)  ·  relevance 18
+### 12. [TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents](https://arxiv.org/abs/2612.48189)
+**Qiutong Chen, Tingjie Wu, Xinrui Yang, et al.**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.48189) · [pdf](https://arxiv.org/pdf/2612.48189)  ·  relevance 18
 <br>matched: `large language model`, `llm`, `agent`
 
-> We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions.…
-
-### 10. [Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting](https://arxiv.org/abs/2612.46279)
-**Yulin Song, Chenxi Sun, Jianwei Huang**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.46279) · [pdf](https://arxiv.org/pdf/2612.46279)  ·  relevance 18
-<br>matched: `large language model`, `llm`, `agent`
-
-> Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that LLM agents increase co-starting. We find that one-shot selection and the order of input candidates for LLM agents affect their choices among equal-cost start times. We therefore…
-
-### 11. [Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization](https://arxiv.org/abs/2612.46991)
-**Yiyang Chen, Siyuan Du, Yanfeng Wang, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.46991) · [pdf](https://arxiv.org/pdf/2612.46991)  ·  relevance 18
-<br>matched: `neurodegenerative`, `longitudinal`
-
-> Adapting medication regimens to the evolving needs of patients with neurodegenerative diseases remains challenging. Existing approaches primarily predict medication combinations, while the integration of disease-specific medical knowledge into sequential prescription revision remains less explored. To address these limitations, we propose Stepwise Credit for Optimizing Regimen Edits (SCORE), a knowledge-guided reinforcement learning framework that integrates longitudinal…
-
-### 12. [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406)
-**Zidan Zhu**  ·  `cs.CL`  ·  [abs](https://arxiv.org/abs/2612.46406) · [pdf](https://arxiv.org/pdf/2612.46406)  ·  relevance 18
-<br>matched: `large language model`, `llm`, `agent`
-
-> Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large language models (LLMs) separately from single-pass System-1 decision models. We present SPOF-Bench, an open deterministic underwriting benchmark over hidden two- and three-hop vendor graphs whose upstream cores degrade and whose vendors re-wire…
+> Despite efforts to satisfy the information needs of large language model (LLM) agents, search itself can give rise to new needs that go unrecognized. Our analysis shows that dependencies across search steps can reveal these needs before agents actively pursue them. Many approaches rely on LLMs to infer these dependencies from interaction histories, but LLMs often struggle to integrate evidence scattered across long contexts. A similar challenge arises in incremental program…
 
 
-<sub>Generated 2026-12-30 23:49 UTC via the arXiv API.</sub>
+<sub>Generated 2026-12-31 20:31 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2026-12-31](digests/2026-12-31.md) — 12 papers
 - [2026-12-30](digests/2026-12-30.md) — 12 papers
 - [2026-12-29](digests/2026-12-29.md) — 12 papers
 - [2026-12-28](digests/2026-12-28.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-11-01](digests/2026-11-01.md) — 12 papers
 - [2026-10-31](digests/2026-10-31.md) — 12 papers
 - [2026-10-30](digests/2026-10-30.md) — 12 papers
-- [2026-10-29](digests/2026-10-29.md) — 12 papers
 
-_…and 120 earlier digests in [`digests/`](digests/)._
+_…and 121 earlier digests in [`digests/`](digests/)._
 
 ---
 
