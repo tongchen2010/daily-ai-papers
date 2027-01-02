@@ -6,7 +6,7 @@ medical/neuro imaging, ranks them against a research-interest profile, and
 publishes a dated digest. It runs entirely on GitHub Actions — no server, no
 manual step.
 
-**Latest digest: 2027-01-01** · browse the full archive below.
+**Latest digest: 2027-01-02** · browse the full archive below.
 
 ## How it works
 
@@ -29,7 +29,7 @@ Edit the interest profile (`CATEGORIES`, `KEYWORDS`, `TOP_N`) at the top of
 
 ## Latest
 
-# arXiv AI/ML digest — 2027-01-01
+# arXiv AI/ML digest — 2027-01-02
 
 _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `eess.IV`, `q-bio.NC`, ranked against a neuro-AI interest profile. Auto-generated._
 
@@ -75,43 +75,44 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 
 > Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update.…
 
-### 8. [Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model](https://arxiv.org/abs/2612.49848)
-**Takehiro Imamura (Nagoya University), Tatsuya Komatsu (LY Corporation), Hokuto Munakata (LY Corporation), et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.49848) · [pdf](https://arxiv.org/pdf/2612.49848)  ·  relevance 21
-<br>matched: `large language model`, `llm`, `multimodal`
-
-> We propose a continuous time modeling framework for video moment retrieval (VMR) with multimodal large language models (MLLMs), which localize temporal segments corresponding to a natural-language query. Unlike prior MLLM-based approaches that generate timestamps as discrete text tokens, we replace timestamp text with a special token and decode it through a dedicated Time Decoder to directly predict continuous time. We further introduce a Time Encoder that maps continuous…
-
-### 9. [PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning](https://arxiv.org/abs/2612.49350)
+### 8. [PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning](https://arxiv.org/abs/2612.49350)
 **Yiming Ma, Vicky Goh, Sebastien Ourselin, et al.**  ·  `cs.CV`  ·  [abs](https://arxiv.org/abs/2612.49350) · [pdf](https://arxiv.org/pdf/2612.49350)  ·  relevance 18
 <br>matched: `representation learning`, `self-supervised`, `segmentation`
 
 > DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked…
 
-### 10. [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.50113)
+### 9. [TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems](https://arxiv.org/abs/2612.50113)
 **Samed Saka**  ·  `cs.CR`  ·  [abs](https://arxiv.org/abs/2612.50113) · [pdf](https://arxiv.org/pdf/2612.50113)  ·  relevance 18
 <br>matched: `large language model`, `llm`, `agent`
 
 > Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast…
 
-### 11. [FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control](https://arxiv.org/abs/2612.49909)
+### 10. [FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control](https://arxiv.org/abs/2612.49909)
 **Yuanpan Zhu, Yushuai Cui, Chao Bai, et al.**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.49909) · [pdf](https://arxiv.org/pdf/2612.49909)  ·  relevance 18
 <br>matched: `large language model`, `llm`, `agent`
 
 > Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches still rely on task-specific reinforcement learning (RL) methods, and whether LLM agents can directly perform closed-loop plasma control remains unexplored and…
 
-### 12. [SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents](https://arxiv.org/abs/2612.50002)
+### 11. [SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents](https://arxiv.org/abs/2612.50002)
 **Jinchen Guan, Kangcheng Deng**  ·  `cs.AI`  ·  [abs](https://arxiv.org/abs/2612.50002) · [pdf](https://arxiv.org/pdf/2612.50002)  ·  relevance 18
 <br>matched: `large language model`, `llm`, `agent`
 
 > An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM) translates the task rules into executable constraints. After each reply, a solver checks which answers remain consistent with the evidence. The agent asks questions to distinguish these answers and stops when…
 
+### 12. [SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials](https://arxiv.org/abs/2612.49673)
+**Wangqian Miao, Mu-Yang Chen, Kaifa Luo, et al.**  ·  `cond-mat.str-el`  ·  [abs](https://arxiv.org/abs/2612.49673) · [pdf](https://arxiv.org/pdf/2612.49673)  ·  relevance 18
+<br>matched: `large language model`, `llm`, `agent`
 
-<sub>Generated 2027-01-01 20:51 UTC via the arXiv API.</sub>
+> Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians. Large language model agents offer a promising route to automating these tasks, but even a calculation that runs to completion and converges may solve the wrong physical problem. We introduce SMART, a framework in which coding agents work from written specifications and tested numerical routines, while runtime…
+
+
+<sub>Generated 2027-01-02 18:56 UTC via the arXiv API.</sub>
 
 ---
 
 ## Archive
 
+- [2027-01-02](digests/2027-01-02.md) — 12 papers
 - [2027-01-01](digests/2027-01-01.md) — 12 papers
 - [2026-12-31](digests/2026-12-31.md) — 12 papers
 - [2026-12-30](digests/2026-12-30.md) — 12 papers
@@ -171,9 +172,8 @@ _The 12 most relevant new papers across `cs.LG`, `cs.AI`, `cs.CV`, `cs.CL`, `ees
 - [2026-11-03](digests/2026-11-03.md) — 12 papers
 - [2026-11-02](digests/2026-11-02.md) — 12 papers
 - [2026-11-01](digests/2026-11-01.md) — 12 papers
-- [2026-10-31](digests/2026-10-31.md) — 12 papers
 
-_…and 122 earlier digests in [`digests/`](digests/)._
+_…and 123 earlier digests in [`digests/`](digests/)._
 
 ---
 
